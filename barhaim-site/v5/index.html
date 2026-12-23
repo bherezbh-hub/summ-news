@@ -500,10 +500,9 @@ h2 .lt,.lt{font-weight:300}
 .gold{background:var(--accent);color:#0d0e10}
 .gold .eyebrow{color:#0d0e10}
 .gold :focus-visible{outline-color:#0d0e10}
-.gold .about-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:start}
 .gold h2{font-weight:700}
 .gold .role{color:#3b2f1d;font-weight:500}
-.gold .about-lead{color:#0d0e10;margin-top:0;font-weight:500;max-width:40ch}
+.gold .about-lead{color:#0d0e10;font-weight:500;max-width:40ch}
 .gold .about-text .body{color:#2c2316}
 .gold .nums{border-top-color:#0d0e10}
 .gold .num b{font-weight:700;letter-spacing:-.05em}
@@ -523,10 +522,11 @@ h2 .lt,.lt{font-weight:300}
   .pchips{grid-template-columns:minmax(0,1fr);gap:12px}
   .pchips a{padding:22px 22px}
   .pchips .pn{font-size:32px;min-width:44px}
-  .gold .about-grid{grid-template-columns:minmax(0,1fr);gap:24px}
   nav li:last-child a{display:block}
 }
 .tile .vis{color:var(--ink)}
+.hero-vis{align-self:center}
+.gold .portrait img{border-radius:0;background:#b8945e}
 </style>
 </head>
 <body>
@@ -560,12 +560,34 @@ h2 .lt,.lt{font-weight:300}
           <a class="btn-line" href="#check">בדיקה מהירה · 6 שאלות</a>
         </div>
       </div>
-      <figure class="hero-photo">
-        <picture>
-          <source type="image/webp" srcset="../assets/erez-480.webp 480w, ../assets/erez-800.webp 800w, ../assets/erez-1200.webp 1200w" sizes="(max-width: 960px) 92vw, 520px">
-          <img src="../assets/erez-800.jpg" width="800" height="1000" alt="ארז בר חיים, מייסד בר חיים" fetchpriority="high" decoding="async">
-        </picture>
-        <figcaption><span>ארז בר חיים</span><span class="gold-t">מייסד</span></figcaption>
+      <figure class="hero-vis" style="margin:0">
+        <div class="ui cc anim" id="cc" role="img" aria-label="דוגמה לכרטיס לקוח: נועה לוי, עם היסטוריית שיחה ב־WhatsApp, הזמנות קודמות והצעת מחיר פתוחה שמוכנה לבדיקה">
+          <div class="cc-head">
+            <span class="av" aria-hidden="true">נל</span>
+            <div><b>נועה לוי</b><small>סטודיו לעיצוב · לקוחה מאז 2023</small></div>
+            <div class="cc-facts"><span>תל אביב</span><span>מעדיפה שעות בוקר</span><span>4 הזמנות</span></div>
+          </div>
+          <div class="cc-body">
+            <div class="cc-col">
+              <h4><span class="wa">WhatsApp</span> השיחה האחרונה</h4>
+              <div class="msg in a1">היי, אשמח להצעה לסדנה נוספת לצוות, כמו בפעם הקודמת<small>היום, 09:12</small></div>
+              <div class="msg out a2">בשמחה! אכין ואשלח עוד היום.<small>היום, 09:20</small></div>
+            </div>
+            <div class="cc-col">
+              <h4>הזמנות קודמות</h4>
+              <ul class="orders">
+                <li><b>סדנת צוות</b><span>18 משתתפים · מרץ 2026</span></li>
+                <li><b>ליווי אישי</b><span>3 מפגשים · נובמבר 2025</span></li>
+                <li><b>סדנת פתיחה</b><span>12 משתתפים · יוני 2024</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="offer a3">
+            <div><span class="k">הצעה פתוחה</span><b>סדנה לצוות · 20 משתתפים</b><p>טיוטה מוכנה לבדיקה, על בסיס ההזמנה ממרץ</p></div>
+            <span class="go a4">לבדיקת הטיוטה</span>
+          </div>
+        </div>
+        <figcaption class="hero-note">כרטיס לקוח לדוגמה · הנתונים בדויים</figcaption>
       </figure>
     </div>
   </section>
@@ -870,12 +892,16 @@ h2 .lt,.lt{font-weight:300}
 
   <section id="about" class="gold" aria-labelledby="h-ab">
     <div class="wrap about-grid">
-      <div class="about-head reveal">
+      <figure class="portrait reveal">
+        <picture>
+          <source type="image/webp" srcset="../assets/erez-480.webp 480w, ../assets/erez-800.webp 800w, ../assets/erez-1200.webp 1200w" sizes="(max-width: 960px) 92vw, 420px">
+          <img src="../assets/erez-800.jpg" width="800" height="1000" alt="ארז בר חיים, מייסד בר חיים" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <div class="about-text reveal">
         <div class="eyebrow">מי מוביל את העבודה</div>
         <h2 id="h-ab">ארז בר חיים.</h2>
         <p class="role">מייסד בר חיים · ייעוץ אסטרטגי וטכנולוגי</p>
-      </div>
-      <div class="about-text reveal">
         <p class="about-lead">הדרך שלי לטכנולוגיה התחילה בעבודה עם אנשים וארגונים: בעשייה הציבורית, בקמפיינים, במחקר ובייעוץ אסטרטגי.</p>
         <p class="body">היום אני מחבר את הניסיון הזה עם בניית מערכות מידע, אוטומציה ו־AI. אני מוביל כל פרויקט באופן אישי, ומשלב אנשי מקצוע נוספים לפי הצורך.</p>
         <div class="nums">
@@ -952,7 +978,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 els.forEach(function(e){io.observe(e)})})();
 
 /* hero card: plays once, never loops */
-(function(){var c=document.getElementById('cc');if(!c)return;if(reduce){c.classList.add('go');return}
+(function(){var c=document.getElementById('cc');if(reduce){c.classList.add('go');return}
 requestAnimationFrame(function(){setTimeout(function(){c.classList.add('go')},350)})})();
 
 /* assistant chat: canned answers, nothing is sent */
