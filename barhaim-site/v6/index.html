@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>בר חיים | עובדים דיגיטליים ומעטפת טכנולוגית לעסקים וארגונים קטנים</title>
-<meta name="description" content="צוות דיגיטלי של עובדים חכמים וחרוצים, שלומדים את העסק שלכם ועושים מה שצריך. אני בונה אותם, מחבר אותם למידע שלכם ומתחזק את כל הטכנולוגיה מתחת.">
+<title>בר חיים | מעטפת טכנולוגית ועובדים דיגיטליים לעסקים וארגונים</title>
+<meta name="description" content="מעטפת טכנולוגית מלאה לעסק ולארגון, מהתכנון ועד היום־יום. ומעל הכול, עובדים דיגיטליים שזוכרים את כל מה שאתם שוכחים.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0d0e10">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/plex-hebrew-400.woff2" crossorigin>
@@ -528,11 +528,9 @@ h2 .lt,.lt{font-weight:300}
 .hero-vis{align-self:center}
 .gold .portrait img{border-radius:0;background:#b8945e}
 /* ===== V6 · digital team ===== */
-.brand{display:flex;flex-direction:column;line-height:1.1}
-.tagline{font-size:12px;font-weight:400;letter-spacing:.02em;color:#a8a399;margin-top:4px}
-.hero h1 span{white-space:normal}
-.hero h1 span:first-child{white-space:nowrap}
-.hero h1{font-size:clamp(38px,4.2vw,62px)}
+
+
+
 .team{background:var(--bg);padding-top:24px}
 .cards4{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .cards4 li{background:var(--card);padding:32px 30px}
@@ -569,21 +567,37 @@ h2 .lt,.lt{font-weight:300}
   .cards4,.ex,.pkg,.base{grid-template-columns:minmax(0,1fr)}
   .cards4{gap:12px}.ex{gap:10px}
   .hero h1 span:first-child{white-space:normal}
-  .tagline{display:none}
+
 }
+.offer-sec{background:var(--bg);padding-top:24px}
+.stack{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stack>li>a,.stack>li{display:flex;flex-direction:column}
+.stack>li{background:var(--card);padding:24px}
+.stack>li.top{border:1px solid rgba(200,164,110,.55);background:#1c1b18}
+.stack>li.top a{color:var(--text);height:100%}
+.stack .vis{min-height:120px;background:#f6f3ed;color:var(--ink);padding:14px;display:flex;flex-direction:column;justify-content:center;gap:8px;font-size:13px;margin-bottom:20px}
+.stack .pn{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--accent)}
+.stack h3{font-size:19px;margin:8px 0 6px}
+.stack p{color:#a8a49c;font-size:15px}
+.stack i{font-style:normal;font-size:13px;color:var(--accent);margin-top:auto;padding-top:12px}
+.team{background:var(--bg2);padding-top:clamp(80px,9vw,128px);border-top:1px solid var(--line)}
+.team .lead{margin-top:6px}
+.ch{background:var(--bg)}
+@media(max-width:1100px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.stack{grid-template-columns:minmax(0,1fr);gap:12px}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="בר חיים, לראש העמוד"><span>בר חיים<i>.</i></span><small class="tagline">להבין את המורכבות. ליצור בהירות.</small></a>
+    <a class="brand" href="#top" aria-label="בר חיים, לראש העמוד">בר חיים<i>.</i></a>
     <nav aria-label="ניווט ראשי">
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">תפריט</button>
       <ul id="menu">
-        <li><a href="#team">הצוות</a></li>
+        <li><a href="#offer">מה אני מציע</a></li>
+        <li><a href="#team">העובדים</a></li>
         <li><a href="#examples">דוגמאות</a></li>
         <li><a href="#check">בדיקה מהירה</a></li>
-        <li><a href="#build">מה מקבלים</a></li>
         <li><a href="#about">אודות</a></li>
         <li><a href="#contact">יצירת קשר</a></li>
       </ul>
@@ -596,8 +610,8 @@ h2 .lt,.lt{font-weight:300}
     <div class="wrap hero-grid">
       <div class="hero-panel">
         <div>
-          <h1 id="h1"><span>עובד נוסף,</span><span>שזוכר את כל מה שאתם שוכחים.</span></h1>
-          <p class="lead">צוות דיגיטלי של עובדים חכמים וחרוצים, שלומדים את העסק שלכם ועושים מה שצריך. אני בונה אותם, מחבר אותם למידע שלכם ומתחזק את כל הטכנולוגיה מתחת.</p>
+          <h1 id="h1"><span>להבין את המורכבות.</span><span>ליצור בהירות.</span></h1>
+          <p class="lead">מעטפת טכנולוגית מלאה לעסק ולארגון, מהתכנון ועד היום־יום. ומעל הכול, עובדים דיגיטליים שזוכרים את כל מה שאתם שוכחים.</p>
         </div>
         <div class="hero-actions">
           <a class="btn-primary" href="#contact">לקבוע שיחת אבחון של 20 דקות <span aria-hidden="true">←</span></a>
@@ -636,11 +650,38 @@ h2 .lt,.lt{font-weight:300}
     </div>
   </section>
 
+  <section id="offer" class="offer-sec" aria-labelledby="h-of">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow">מה אני מציע</div>
+        <h2 id="h-of">מעטפת טכנולוגית אחת<br><span class="lt">לכל הארגון.</span></h2>
+      </div>
+      <ol class="stack reveal">
+        <li><div class="vis" aria-hidden="true">
+            <div class="pm"><span>פנייה</span><i>←</i><span class="x">הצעה</span><i>←</i><span>תשלום</span></div>
+            <p class="pm-cap">כאן זה נתקע</p>
+          </div><span class="pn">01</span><h3>תוכנית ברורה</h3><p>ממפים איך עובדים היום, ומחליטים מה לשנות קודם.</p></li>
+        <li><div class="vis" aria-hidden="true">
+            <div class="nums3"><div><b>7</b><span>פניות פתוחות</span></div><div><b>3</b><span>הצעות ממתינות</span></div><div><b>12</b><span>נסגרו החודש</span></div></div>
+          </div><span class="pn">02</span><h3>כל המידע במקום אחד</h3><p>לקוחות, הזמנות ומשימות במערכת אחת.</p></li>
+        <li><div class="vis" aria-hidden="true">
+            <div class="chain"><span>טופס נשלח באתר <i>✓</i></span><span>נכנס לרשימת הפניות <i>✓</i></span><span>נשלח אישור ללקוח <i>✓</i></span></div>
+          </div><span class="pn">03</span><h3>מערכות שמדברות זו עם זו</h3><p>פרט שהוזן פעם אחת מגיע לכל מקום.</p></li>
+        <li class="top"><a href="#team"><div class="vis" aria-hidden="true">
+            <div class="mini-b">הכנתי טיוטה לנועה. לשלוח?</div>
+            <div class="mini-a"><span>אישור</span><span>עריכה</span></div>
+          </div><span class="pn">04</span><h3>ומעל הכול, עובדים דיגיטליים</h3><p>סוכנים חכמים שעושים את העבודה שנופלת.</p><i>איך זה עובד ↓</i></a></li>
+      </ol>
+      <p class="team-more reveal">אני האחראי על כל הטכנולוגיה, כדי שאתם תוכלו לעבוד.</p>
+    </div>
+  </section>
+
   <section id="team" class="team" aria-labelledby="h-tm">
     <div class="wrap">
       <div class="reveal">
-        <div class="eyebrow">התפיסה</div>
-        <h2 id="h-tm">הצוות הדיגיטלי של העסק שלכם.</h2>
+        <div class="eyebrow">העובדים הדיגיטליים</div>
+        <h2 id="h-tm">עובד נוסף,<br><span class="lt">שזוכר את כל מה שאתם שוכחים.</span></h2>
+        <p class="lead">צוות דיגיטלי של עובדים חכמים וחרוצים, שלומדים את העסק שלכם ועושים מה שצריך.</p>
       </div>
       <ol class="cards4 reveal">
         <li><span class="pn">01</span><h3>מקבל תפקיד</h3><p>כמו עובד חדש, הוא נכנס לעבודה עם הגדרת תפקיד ברורה.</p></li>
@@ -1012,7 +1053,7 @@ h2 .lt,.lt{font-weight:300}
   </section>
 </main>
 
-<footer><div class="wrap"><span>בר חיים. להבין את המורכבות. ליצור בהירות. © <span id="year"></span></span><nav class="foot" aria-label="קישורי תחתית"><a href="#about">אודות</a><a href="#contact">יצירת קשר</a><a href="mailto:Erez@barhaim.co.il"><bdi>Erez@barhaim.co.il</bdi></a><a href="tel:+972507543510"><bdi>050-7543510</bdi></a><a href="/privacy/">מדיניות פרטיות</a><a href="/terms/">תנאי שימוש</a><a href="/data-deletion/">מחיקת מידע</a></nav></div></footer>
+<footer><div class="wrap"><span>בר חיים. © <span id="year"></span></span><nav class="foot" aria-label="קישורי תחתית"><a href="#about">אודות</a><a href="#contact">יצירת קשר</a><a href="mailto:Erez@barhaim.co.il"><bdi>Erez@barhaim.co.il</bdi></a><a href="tel:+972507543510"><bdi>050-7543510</bdi></a><a href="/privacy/">מדיניות פרטיות</a><a href="/terms/">תנאי שימוש</a><a href="/data-deletion/">מחיקת מידע</a></nav></div></footer>
 
 <script>
 document.documentElement.classList.add('js');
