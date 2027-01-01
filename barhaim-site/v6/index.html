@@ -585,6 +585,14 @@ h2 .lt,.lt{font-weight:300}
 .ch{background:var(--bg)}
 @media(max-width:1100px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:960px){.stack{grid-template-columns:minmax(0,1fr);gap:12px}}
+.hero-grid.solo{grid-template-columns:minmax(0,1fr)}
+.hero-grid.solo .hero-panel{padding:clamp(44px,6vw,96px) clamp(28px,6vw,96px)}
+.hero-grid.solo .lead{max-width:52ch}
+.team-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;margin-top:48px}
+.team-grid .cards4{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0;gap:16px}
+.team-grid .cards4 li{padding:26px 24px}
+.team-vis{margin:0}
+@media(max-width:960px){.team-grid{grid-template-columns:minmax(0,1fr)}.team-grid .cards4{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -607,7 +615,7 @@ h2 .lt,.lt{font-weight:300}
 
 <main id="top">
   <section class="hero" aria-labelledby="h1">
-    <div class="wrap hero-grid">
+    <div class="wrap hero-grid solo">
       <div class="hero-panel">
         <div>
           <h1 id="h1"><span>להבין את המורכבות.</span><span>ליצור בהירות.</span></h1>
@@ -618,35 +626,6 @@ h2 .lt,.lt{font-weight:300}
           <a class="btn-line" href="#check">בדיקה מהירה · 6 שאלות</a>
         </div>
       </div>
-      <figure class="hero-vis" style="margin:0">
-        <div class="ui cc anim" id="cc" role="img" aria-label="דוגמה לכרטיס לקוח: נועה לוי, עם היסטוריית שיחה ב־WhatsApp, הזמנות קודמות והצעת מחיר פתוחה שמוכנה לבדיקה">
-          <div class="cc-head">
-            <span class="av" aria-hidden="true">נל</span>
-            <div><b>נועה לוי</b><small>סטודיו לעיצוב · לקוחה מאז 2023</small></div>
-            <div class="cc-facts"><span>תל אביב</span><span>מעדיפה שעות בוקר</span><span>4 הזמנות</span></div>
-          </div>
-          <div class="cc-body">
-            <div class="cc-col">
-              <h4><span class="wa">WhatsApp</span> השיחה האחרונה</h4>
-              <div class="msg in a1">היי, אשמח להצעה לסדנה נוספת לצוות, כמו בפעם הקודמת<small>היום, 09:12</small></div>
-              <div class="msg out a2">בשמחה! אכין ואשלח עוד היום.<small>היום, 09:20</small></div>
-            </div>
-            <div class="cc-col">
-              <h4>הזמנות קודמות</h4>
-              <ul class="orders">
-                <li><b>סדנת צוות</b><span>18 משתתפים · מרץ 2026</span></li>
-                <li><b>ליווי אישי</b><span>3 מפגשים · נובמבר 2025</span></li>
-                <li><b>סדנת פתיחה</b><span>12 משתתפים · יוני 2024</span></li>
-              </ul>
-            </div>
-          </div>
-          <div class="offer a3">
-            <div><span class="k">הצעה פתוחה</span><b>סדנה לצוות · 20 משתתפים</b><p>טיוטה מוכנה לבדיקה, על בסיס ההזמנה ממרץ</p></div>
-            <span class="go a4">לבדיקת הטיוטה</span>
-          </div>
-        </div>
-        <figcaption class="hero-note">כרטיס לקוח לדוגמה · הנתונים בדויים</figcaption>
-      </figure>
     </div>
   </section>
 
@@ -683,12 +662,43 @@ h2 .lt,.lt{font-weight:300}
         <h2 id="h-tm">עובד נוסף,<br><span class="lt">שזוכר את כל מה שאתם שוכחים.</span></h2>
         <p class="lead">צוות דיגיטלי של עובדים חכמים וחרוצים, שלומדים את העסק שלכם ועושים מה שצריך.</p>
       </div>
+      <div class="team-grid">
+<figure class="team-vis reveal">
+        <div class="ui cc anim" id="cc" role="img" aria-label="דוגמה לכרטיס לקוח: נועה לוי, עם היסטוריית שיחה ב־WhatsApp, הזמנות קודמות והצעת מחיר פתוחה שמוכנה לבדיקה">
+          <div class="cc-head">
+            <span class="av" aria-hidden="true">נל</span>
+            <div><b>נועה לוי</b><small>סטודיו לעיצוב · לקוחה מאז 2023</small></div>
+            <div class="cc-facts"><span>תל אביב</span><span>מעדיפה שעות בוקר</span><span>4 הזמנות</span></div>
+          </div>
+          <div class="cc-body">
+            <div class="cc-col">
+              <h4><span class="wa">WhatsApp</span> השיחה האחרונה</h4>
+              <div class="msg in a1">היי, אשמח להצעה לסדנה נוספת לצוות, כמו בפעם הקודמת<small>היום, 09:12</small></div>
+              <div class="msg out a2">בשמחה! אכין ואשלח עוד היום.<small>היום, 09:20</small></div>
+            </div>
+            <div class="cc-col">
+              <h4>הזמנות קודמות</h4>
+              <ul class="orders">
+                <li><b>סדנת צוות</b><span>18 משתתפים · מרץ 2026</span></li>
+                <li><b>ליווי אישי</b><span>3 מפגשים · נובמבר 2025</span></li>
+                <li><b>סדנת פתיחה</b><span>12 משתתפים · יוני 2024</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="offer a3">
+            <div><span class="k">הצעה פתוחה</span><b>סדנה לצוות · 20 משתתפים</b><p>טיוטה מוכנה לבדיקה, על בסיס ההזמנה ממרץ</p></div>
+            <span class="go a4">לבדיקת הטיוטה</span>
+          </div>
+        </div>
+        <figcaption class="hero-note">ככה נראה לקוח אחרי שהעובד הדיגיטלי אסף עליו הכול מהוואטסאפ, מהמייל ומהמסמכים. כרטיס לדוגמה, הנתונים בדויים.</figcaption>
+      </figure>
       <ol class="cards4 reveal">
         <li><span class="pn">01</span><h3>מקבל תפקיד</h3><p>כמו עובד חדש, הוא נכנס לעבודה עם הגדרת תפקיד ברורה.</p></li>
         <li><span class="pn">02</span><h3>חכם</h3><p>מכיר את הלקוחות, המחירים וההיסטוריה של העסק.</p></li>
         <li><span class="pn">03</span><h3>חרוץ</h3><p>לא שוכח, לא דוחה למחר ועובד גם כשכולם עסוקים.</p></li>
         <li><span class="pn">04</span><h3>אתם המנהלים</h3><p>הוא מכין ומזכיר, ואתם מאשרים מה יוצא ללקוח.</p></li>
       </ol>
+      </div>
       <p class="team-more reveal">מתחילים בעובד אחד, ומוסיפים עוד כשהעסק צריך.</p>
     </div>
   </section>
@@ -1072,8 +1082,8 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 els.forEach(function(e){io.observe(e)})})();
 
 /* hero card: plays once, never loops */
-(function(){var c=document.getElementById('cc');if(reduce){c.classList.add('go');return}
-requestAnimationFrame(function(){setTimeout(function(){c.classList.add('go')},350)})})();
+(function(){var c=document.getElementById('cc');if(!c)return;if(reduce||!('IntersectionObserver' in window)){c.classList.add('go');return}
+var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(function(){c.classList.add('go')},250);o.disconnect()}},{threshold:.4});o.observe(c)})();
 
 /* assistant chat: canned answers, nothing is sent */
 (function(){
