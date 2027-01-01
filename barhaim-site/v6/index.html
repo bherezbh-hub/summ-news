@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>בר חיים | מעטפת טכנולוגית ועובדים דיגיטליים לעסקים וארגונים</title>
-<meta name="description" content="אתם מנהלים את העסק. אני דואג לטכנולוגיה. מהמערכות ועד עובדים דיגיטליים שזוכרים את מה ששוכחים.">
+<meta name="description" content="אתם מנהלים את העסק. אני דואג לטכנולוגיה. אני מחבר את המערכות שכבר יש לכם, בונה חדשות כשצריך, ומעליהן עובדים דיגיטליים שמרכזים פניות, עוקבים אחרי מה שפתוח ומכינים טיוטות. אתם מאשרים לפני שמשהו יוצא.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0d0e10">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/plex-hebrew-400.woff2" crossorigin>
@@ -643,6 +643,46 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
 .wa-read{margin-top:16px;border-inline-start:3px solid var(--accent);padding:4px 16px}
 .wa-read b{display:block;font-size:17px;font-weight:600;line-height:1.6;color:var(--text)}
 .wa-read span{display:block;margin-top:6px;font-size:13px;color:#8f8b84}
+.hero-grid.duo{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:center}
+.hero-work{margin:0}
+.hw{background:#f6f3ed;color:var(--ink);padding:18px;border-radius:12px}
+.hw-h{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid #e2dccf}
+.hw-h .av{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--accent);display:grid;place-items:center;font-weight:700}
+.hw-h b{display:block;font-size:15px}.hw-h small{font-size:12.5px;color:#6b665e}
+.hw ul{list-style:none;margin:10px 0 0;padding:0}
+.hw li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:14.5px;line-height:1.5;border-bottom:1px dashed #e2dccf}
+.hw li:last-child{border-bottom:0}
+.hw li i{font-style:normal;flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:#e4efe3;color:#2f6b3a}
+.hw li.wait{background:#fbf3e4;margin:0 -8px;padding:9px 8px;border-radius:6px}
+.hw li.wait i{background:var(--accent);color:#fff}
+.hero-work figcaption{margin-top:10px;font-size:13px;color:#8f8b84;text-align:center}
+.plan{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:12.5px}
+.plan li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #e2dccf;padding:5px 8px;border-radius:5px;color:#4a463f}
+.plan b{flex:none;width:18px;height:18px;border-radius:50%;background:#e2dccf;display:grid;place-items:center;font-size:11px}
+.plan li.d{color:#8f8b84}.plan li.d i{font-style:normal;color:#2f6b3a;margin-inline-start:auto}
+.plan li.n{border-color:var(--accent-ink);color:var(--ink);font-weight:600}.plan li.n b{background:var(--accent);color:#fff}
+.sync .sys{display:flex;align-items:center;justify-content:center;gap:5px}
+.sync .sys i{font-style:normal;color:var(--accent-ink);font-size:13px}
+.sync .sys span{white-space:nowrap;font-size:11.5px;background:#fff;border:1px solid #e2dccf;padding:6px 7px;border-radius:5px;position:relative}
+.sync .sys span.mid{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:600}
+.sync p{margin:10px 0 0;font-size:12.5px;color:#6b665e;text-align:center}
+.ctl-con{margin:28px 0 0;max-width:70ch;color:#cfcac2;font-size:17px;line-height:1.75}
+.ctl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.ctl3 .col{background:var(--card);padding:24px}
+.ctl3 .col.wait{border:1px solid rgba(200,164,110,.55)}
+.ctl3 h3{font-size:18px;margin:0 0 12px;color:var(--accent)}
+.ctl3 ul{margin:0;padding:0;list-style:none}
+.ctl3 li{padding:9px 0;border-top:1px solid var(--line);color:#cfcac2;font-size:15.5px;line-height:1.6}
+.drtxt{display:block;width:100%;margin-top:10px;font:inherit;font-size:14px;padding:8px;border:1px solid var(--accent-ink);border-radius:6px;background:#fffdf8;color:var(--ink);resize:vertical}
+.again{margin-top:10px;background:none;border:1px solid #6b665e;color:#d8d3ca;font:inherit;font-size:14px;padding:6px 14px;border-radius:6px;cursor:pointer}
+.r-ex{background:#f4f1ea;padding:12px 14px;border-radius:6px;margin:0 0 10px}
+.r-copied{font-size:14px;color:var(--accent-ink);margin:8px 0 0}
+nav ul{gap:24px}
+@media(max-width:1200px){nav ul{gap:16px;font-size:14px}}
+@media(max-width:960px){.hero-grid.duo{grid-template-columns:minmax(0,1fr)}.ctl3{grid-template-columns:minmax(0,1fr)}}
+
+.hero-grid.duo h1{font-size:clamp(38px,3.7vw,58px)}
+.hero-grid.duo h1 span{display:block}
 </style>
 </head>
 <body>
@@ -654,11 +694,12 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
       <ul id="menu">
         <li><a href="#offer">מה אני מציע</a></li>
         <li><a href="#team">העובדים</a></li>
+        <li><a href="#about">אודות</a></li>
         <li><a href="#examples">דוגמאות</a></li>
         <li><a href="#check">בדיקה מהירה</a></li>
-        <li><a href="#about">אודות</a></li>
+        <li><a href="#build">תהליך ומחיר</a></li>
         <li><a href="#faq">שאלות</a></li>
-        <li><a href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">שיחת היכרות</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
       </ul>
     </nav>
   </div>
@@ -666,19 +707,31 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
 
 <main id="top">
   <section class="hero" aria-labelledby="h1">
-    <div class="wrap hero-grid solo">
+    <div class="wrap hero-grid duo">
       <div class="hero-panel">
         <div>
           <p class="slogan">להבין את המורכבות. ליצור בהירות.</p>
           <h1 id="h1"><span>אתם מנהלים את העסק.</span><span>אני דואג לטכנולוגיה.</span></h1>
-          <p class="lead">מהמערכות ועד עובדים דיגיטליים שזוכרים את מה ששוכחים.</p>
+          <p class="lead">אני מחבר את המערכות שכבר יש לכם, בונה חדשות כשצריך, ומעליהן עובדים דיגיטליים שמרכזים פניות, עוקבים אחרי מה שפתוח ומכינים טיוטות. אתם מאשרים לפני שמשהו יוצא.</p>
         </div>
         <div class="hero-actions">
-          <a class="btn-primary" href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">שיחת היכרות חינם · 20 דקות <span aria-hidden="true">←</span></a>
+          <a class="btn-primary" href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">לקבוע שיחה ב־WhatsApp · 20 דקות <span aria-hidden="true">←</span></a>
           <a class="btn-line" href="#check">בדיקה מהירה · 6 שאלות</a>
         </div>
-        <p class="hero-small">בלי עלות, בוואטסאפ או בטלפון. לעסקים קטנים, <a href="#orgs">ולעמותות וארגונים</a>.</p>
+        <p class="hero-small">שיחת היכרות בלי עלות. לעסקים קטנים, <a href="#orgs">ולעמותות וארגונים</a>.</p>
       </div>
+      <figure class="hero-work" aria-label="דוגמה להמחשה: יום של עובד דיגיטלי">
+        <div class="ui hw" aria-hidden="true">
+          <div class="hw-h"><span class="av">ע</span><div><b>העובד הדיגיטלי</b><small>היום, 08:30</small></div></div>
+          <ul>
+            <li class="ok"><i>✓</i><span>3 פניות חדשות מוואטסאפ נכנסו לרשימה</span></li>
+            <li class="ok"><i>✓</i><span>כרטיס הלקוח של נועה עודכן</span></li>
+            <li class="wait"><i>•</i><span>טיוטת הצעה לאבי מחכה לאישור שלכם</span></li>
+            <li class="ok"><i>✓</i><span>סיכום הבוקר נשלח אליכם</span></li>
+          </ul>
+        </div>
+        <figcaption>דוגמה להמחשה · הנתונים בדויים</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -690,44 +743,20 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
       </div>
       <ol class="stack reveal">
         <li><div class="vis" aria-hidden="true">
-            <div class="pm"><span>פנייה</span><i>←</i><span class="x">הצעה</span><i>←</i><span>תשלום</span></div>
-            <p class="pm-cap">המיפוי מראה איפה זה נתקע</p>
+            <ol class="plan"><li class="d"><b>1</b>מיפוי: איך עובדים היום <i>✓</i></li><li class="n"><b>2</b>קודם: פניות שנשארות בלי מענה</li><li><b>3</b>אחר כך: הצעות מחיר</li></ol>
           </div><span class="pn">01</span><h3>תוכנית ברורה</h3><p>ממפים איך עובדים היום, ומחליטים מה לשנות קודם.</p></li>
         <li><div class="vis" aria-hidden="true">
             <div class="nums3"><div><b>7</b><span>פניות פתוחות</span></div><div><b>3</b><span>הצעות ממתינות</span></div><div><b>12</b><span>נסגרו החודש</span></div></div>
-          </div><span class="pn">02</span><h3>כל המידע במקום אחד</h3><p>לקוחות, הזמנות ומשימות במערכת אחת.</p></li>
+          </div><span class="pn">02</span><h3>המידע במקום אחד</h3><p>לקוחות, הזמנות ומשימות במערכת אחת.</p></li>
         <li><div class="vis" aria-hidden="true">
-            <div class="chain"><span>טופס נשלח באתר <i>✓</i></span><span>נכנס לרשימת הפניות <i>✓</i></span><span>נשלח אישור ללקוח <i>✓</i></span></div>
+            <div class="sync"><div class="sys"><span>וואטסאפ</span><i>⇄</i><span class="mid">מערכת לקוחות</span><i>⇄</i><span>חשבוניות</span></div><p>טלפון חדש של לקוח, מתעדכן בכל מקום</p></div>
           </div><span class="pn">03</span><h3>מערכות שמדברות זו עם זו</h3><p>פרט שהוזן פעם אחת מגיע לכל מקום.</p></li>
         <li class="top"><a href="#team"><div class="vis" aria-hidden="true">
             <div class="mini-b">הכנתי טיוטה לנועה. לשלוח?</div>
             <div class="mini-a"><span>אישור</span><span>עריכה</span></div>
           </div><span class="pn">04</span><h3>ומעל הכול, עובדים דיגיטליים</h3><p>סוכנים חכמים שמטפלים בפניות, במעקבים ובתזכורות.</p><i>איך זה עובד ↓</i></a></li>
       </ol>
-      <p class="team-more reveal">אני האחראי על כל הטכנולוגיה, כדי שאתם תוכלו לעבוד.</p>
-    </div>
-  </section>
-
-  <section id="about" class="gold" aria-labelledby="h-ab">
-    <div class="wrap about-grid">
-      <figure class="portrait reveal">
-        <picture>
-          <source type="image/webp" srcset="../assets/erez-480.webp 480w, ../assets/erez-800.webp 800w, ../assets/erez-1200.webp 1200w" sizes="(max-width: 960px) 92vw, 420px">
-          <img src="../assets/erez-800.jpg" width="800" height="1000" alt="ארז בר חיים, מייסד בר חיים" decoding="async">
-        </picture>
-      </figure>
-      <div class="about-text reveal">
-        <div class="eyebrow">מי מוביל את העבודה</div>
-        <h2 id="h-ab">ארז בר חיים.</h2>
-        <p class="role">מייסד בר חיים · ייעוץ אסטרטגי וטכנולוגי</p>
-        <p class="about-lead">אני מאפיין ובונה מערכות מידע, אוטומציות ועובדים דיגיטליים לעסקים ולארגונים, ומתחזק אותם לאורך זמן. אני מוביל כל פרויקט באופן אישי, ומשלב אנשי מקצוע נוספים לפי הצורך.</p>
-        <p class="body">הגעתי לטכנולוגיה מעבודה עם אנשים וארגונים, בעשייה ציבורית, במחקר ובייעוץ אסטרטגי.</p>
-        <div class="nums">
-          <div class="num"><b>3M+</b><span>רשומות מידע במערכות שאפיינתי ובניתי</span></div>
-          <div class="num"><b>15+</b><span>שנות ניסיון בעשייה ציבורית, קמפיינים, מחקר, ייעוץ אסטרטגי ומערכות מידע</span></div>
-        </div>
-        <p class="edu">תואר ראשון בפרסום ותקשורת שיווקית · תואר שני במדיניות ציבורית, האוניברסיטה העברית בירושלים</p>
-      </div>
+      <p class="team-more reveal">אני אחראי על הטכנולוגיה, כדי שאתם תוכלו לעבוד.</p>
     </div>
   </section>
 
@@ -779,6 +808,29 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
     </div>
   </section>
 
+  <section id="about" class="gold" aria-labelledby="h-ab">
+    <div class="wrap about-grid">
+      <figure class="portrait reveal">
+        <picture>
+          <source type="image/webp" srcset="../assets/erez-480.webp 480w, ../assets/erez-800.webp 800w, ../assets/erez-1200.webp 1200w" sizes="(max-width: 960px) 92vw, 420px">
+          <img src="../assets/erez-800.jpg" width="800" height="1000" alt="ארז בר חיים, מייסד בר חיים" decoding="async">
+        </picture>
+      </figure>
+      <div class="about-text reveal">
+        <div class="eyebrow">מי מוביל את העבודה</div>
+        <h2 id="h-ab">ארז בר חיים.</h2>
+        <p class="role">מייסד בר חיים · ייעוץ אסטרטגי וטכנולוגי</p>
+        <p class="about-lead">אני מאפיין ובונה מערכות מידע, אוטומציות ועובדים דיגיטליים לעסקים ולארגונים, ומתחזק אותם לאורך זמן. אני מוביל כל פרויקט באופן אישי, ומשלב אנשי מקצוע נוספים לפי הצורך.</p>
+        <p class="body">הגעתי לטכנולוגיה מעבודה עם אנשים וארגונים, בעשייה ציבורית, במחקר ובייעוץ אסטרטגי.</p>
+        <div class="nums">
+          <div class="num"><b>3M+</b><span>רשומות מידע במערכות שאפיינתי ובניתי</span></div>
+          <div class="num"><b>15+</b><span>שנות ניסיון בעשייה ציבורית, קמפיינים, מחקר, ייעוץ אסטרטגי ומערכות מידע</span></div>
+        </div>
+        <p class="edu">תואר ראשון בפרסום ותקשורת שיווקית · תואר שני במדיניות ציבורית, האוניברסיטה העברית בירושלים</p>
+      </div>
+    </div>
+  </section>
+
   <section id="examples" class="ch" aria-labelledby="h-ex">
     <span id="challenge" class="anchor" aria-hidden="true"></span>
     <div class="wrap">
@@ -791,10 +843,10 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
         <li class="has-demo"><a href="#p2"><b>אותה עבודה, שוב ושוב</b><span>מכין טיוטות של הצעות ומסמכים מהמידע הקיים, לאישור שלכם.</span><i>לראות איך זה עובד ↓</i></a></li>
         <li class="has-demo"><a href="#p3"><b>הכול נמצא בראש של מישהו</b><span>עונה על שאלות מתוך המידע ושולח סיכום יומי של מה פתוח.</span><i>לראות איך זה עובד ↓</i></a></li>
         <li><div><b>הצעות מחיר שלא נענו</b><span>מזכיר לחזור ללקוח אחרי כמה ימים ומכין נוסח.</span></div></li>
-        <li><div><b>תזכורות ללקוחות נשלחות ידנית</b><span>שולח תזכורת לפני פגישה, ובקשה לחוות דעת אחרי עבודה.</span></div></li>
+        <li><div><b>תזכורות ללקוחות נשלחות ידנית</b><span>שולח תזכורת קבועה לפני פגישה, אם אישרתם מראש, ומכין בקשה לחוות דעת אחרי עבודה.</span></div></li>
         <li><div><b>תשלומים שמתעכבים</b><span>מסמן מי עוד לא שילם ומכין תזכורת, לאישור שלכם.</span></div></li>
       </ol>
-      <p class="rule reveal">העובדים הדיגיטליים מכינים, מסכמים ומזכירים. שום דבר לא יוצא ללקוח בלי אישור שלכם, חוץ ממענים קבועים שאישרתם מראש. <a href="#control">מה זה אומר בפועל ↓</a></p>
+      <p class="rule reveal">העובדים הדיגיטליים מכינים, מסכמים ומזכירים. מה יוצא ללקוח, אתם מחליטים. <a href="#control">מה הוא עושה לבד ומה באישור ↓</a></p>
     </div>
   </section>
 
@@ -867,10 +919,10 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
           <div class="stage">
           <ol class="flow">
             <li class="f"><span class="actor a-client">לקוח</span><div><b>1. הלקוח פונה</b><div class="bubble">״שלום, נשמח להצעה לאירוע נוסף, במתכונת דומה לפעם הקודמת.״</div></div></li>
-            <li class="f"><span class="actor a-system">העובד</span><div><b>2. העובד מכין טיוטה</b><div class="dr">הצעת מחיר לאירוע <span>טיוטה לבדיקה</span><br>מבוסס על: כרטיס הלקוח · האירוע הקודם · המחירון</div></div></li>
+            <li class="f"><span class="actor a-system">העובד</span><div><b>2. העובד מכין טיוטה</b><div class="dr">הצעת מחיר לאירוע <span>טיוטה לבדיקה</span><br>מבוסס על: כרטיס הלקוח · האירוע הקודם · המחירון<textarea id="drtxt" class="drtxt" rows="3" hidden aria-label="עריכת הטיוטה (הדמיה)">שלום נועה, מצורפת הצעה לסדנה לצוות של 20 משתתפים, במתכונת של הסדנה ממרץ. אשמח לענות על כל שאלה.</textarea></div></div></li>
             <li class="f"><span class="actor a-human">אתם</span><div><b>3. בודקים ומאשרים</b>
               <div class="approve" role="group" aria-label="פעולות על הטיוטה (הדמיה)"><button type="button" id="ok">אישור ושליחה</button><button type="button" class="sec" id="edit">עריכת הטיוטה</button></div>
-              <p class="sim" id="simmsg" aria-live="polite"></p></div></li>
+              <p class="sim" id="simmsg" aria-live="polite"></p><button type="button" class="again" id="again" hidden>להריץ שוב</button></div></li>
             <li class="f" id="f4"><span class="actor a-system">העובד</span><div><b id="f4h">4. ממתין לאישור שלכם</b><p class="done" id="f4p">ההצעה לא יוצאת עד שתאשרו.</p></div></li>
           </ol>
           <div class="branch"><span class="actor a-system">העובד</span><span>בקשה להנחה חריגה</span><span aria-hidden="true">←</span><span>מועברת לאישור מנהל</span></div>
@@ -930,10 +982,11 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
         <div class="eyebrow">אתם בשליטה</div>
         <h2 id="h-cl">מה העובד עושה לבד,<br><span class="lt">ומה מחכה לכם.</span></h2>
       </div>
-      <div class="ctl reveal">
-        <div><span class="pn">מה מחברים</span><h3>רק את מה שתבחרו.</h3><p>וואטסאפ, מייל, יומן, חשבוניות או מערכת הלקוחות. את הוואטסאפ העסקי העובד קורא רק אחרי שאישרתם. אפשר להתחיל בחיבור אחד ולהוסיף אחר כך.</p></div>
-        <div><span class="pn">מה הוא עושה לבד</span><h3>מסדר, מסכם ומזכיר.</h3><p>מרכז פניות, מעדכן רשימות, מכין טיוטות ושולח לכם תזכורות. ללקוחות הוא עונה לבד רק בנושאים שאישרתם מראש.</p></div>
-        <div class="wait"><span class="pn">מה מחכה לאישור</span><h3>כל השאר.</h3><p>הודעה, הצעת מחיר או מסמך שיוצאים ללקוח. אתם רואים את הטיוטה, מתקנים ומאשרים.</p></div>
+      <p class="ctl-con reveal">מחברים רק את המערכות שתבחרו: וואטסאפ, מייל, יומן, חשבוניות או מערכת הלקוחות. את הוואטסאפ העסקי העובד קורא רק אחרי שאישרתם. אפשר להתחיל בחיבור אחד.</p>
+      <div class="ctl3 reveal" role="table" aria-label="מה העובד עושה לבד ומה באישור">
+        <div class="col" role="rowgroup"><h3 role="columnheader">לבד</h3><ul><li>מרכז פניות ומסמן מה פתוח</li><li>מעדכן רשימות וכרטיסי לקוח</li><li>מכין טיוטות</li><li>שולח לכם סיכומים ותזכורות</li></ul></div>
+        <div class="col" role="rowgroup"><h3 role="columnheader">לבד, רק אם אישרתם מראש</h3><ul><li>מענים קבועים ללקוחות, למשל שעות פעילות או אישור שהפנייה התקבלה</li><li>תזכורת קבועה לפני פגישה</li></ul></div>
+        <div class="col wait" role="rowgroup"><h3 role="columnheader">תמיד באישור שלכם</h3><ul><li>הצעות מחיר ומסמכים</li><li>הודעה אישית ללקוח</li><li>כל מה שקשור לכסף או להנחה</li></ul></div>
       </div>
     </div>
   </section>
@@ -962,14 +1015,14 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
         <h2 id="h-qz">לא ברור מאיפה להתחיל.</h2>
         <p class="lead">יש רעיונות, ולא ברור מה מתאים לכם. שש שאלות קצרות, ובסופן אפיון ראשוני: אילו כיוונים מתאימים, ומה הצעד הראשון.</p>
         <ul class="check-facts">
-          <li>כ־2 דקות, בלחיצות בלבד</li>
+          <li>כ־2 דקות, רובן בלחיצות</li>
           <li>בלי פרטים אישיים</li>
           <li>התשובות נשארות בדפדפן שלכם ולא נשמרות</li>
         </ul>
       </div>
 
       <div class="quiz" id="quiz">
-        <noscript><p class="q-noscript">הבדיקה דורשת JavaScript. אפשר גם <a href="#contact">לספר לנו ישירות</a> מה מעסיק אתכם.</p></noscript>
+        <noscript><p class="q-noscript">הבדיקה דורשת JavaScript. אפשר גם <a href="#contact">לספר לי ישירות</a> מה מעסיק אתכם.</p></noscript>
         <form id="qform" novalidate>
           <div class="q-progress" aria-hidden="true"><span id="qbar"></span></div>
           <p class="q-count" id="qcount" aria-live="polite">שאלה 1 מתוך 6</p>
@@ -1058,8 +1111,8 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
   <section id="build" class="build" aria-labelledby="h-bd">
     <div class="wrap">
       <div class="reveal">
-        <div class="eyebrow">מה מקבלים ואיך</div>
-        <h2 id="h-bd">העובד הראשון,<br><span class="lt">בארבעה שלבים.</span></h2>
+        <div class="eyebrow">העובד הראשון, בארבעה שלבים</div>
+        <h2 id="h-bd">תהליך ומחיר.</h2>
       </div>
       <ol class="steps reveal">
         <li><span class="sn">01</span><h3>מקשיבים</h3><p>שיחת היכרות של 20 דקות, בלי עלות. בוחרים את המשימה שהכי מעיקה עליכם היום.</p></li>
@@ -1076,42 +1129,18 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
         <aside class="pkg-end">
           <span class="k2">מה יש לכם ביד בסוף</span>
           <p>עובד דיגיטלי שעושה כל יום עבודה מוגדרת אחת, על תשתית שאתם לא צריכים לנהל בעצמכם.</p>
-          <span class="k2">אחר כך</span>
-          <p>מוסיפים עובדים בתפקידים נוספים, לפי מה שהעסק צריך.</p>
+          <span class="k2">ממשיכים</span>
+          <p>תחזוקה שוטפת, ועובדים נוספים בתפקידים חדשים כשצריך. לארגונים גדולים יותר: ליווי טכנולוגי מתמשך, כמו מנהל טכנולוגיה מבחוץ.</p>
         </aside>
       </div>
       <h3 class="base-h reveal">המעטפת מתחת</h3>
       <ul class="base reveal">
         <li><b>מערכת לקוחות אחת</b>כל הלקוחות, הפניות וההיסטוריה במקום אחד.</li>
-        <li><b>חיבור למה שכבר יש</b>וואטסאפ, חשבוניות, יומן.</li>
+        <li><b>חיבור למה שכבר יש</b>וואטסאפ, חשבוניות, יומן, לפי מה שתבחרו.</li>
         <li><b>שרת ייעודי לעסק</b>עם גיבוי ועדכונים.</li>
         <li><b>איש קשר אחד</b>לכל שאלה טכנולוגית פונים אליי.</li>
       </ul>
       <p class="who reveal">את העבודה מוביל ארז בר חיים באופן אישי, בשילוב אנשי מקצוע נוספים לפי צורכי הפרויקט.</p>
-    </div>
-  </section>
-
-  <section id="work" class="work" aria-labelledby="h-wk">
-    <div class="wrap">
-      <div class="reveal">
-        <div class="eyebrow">איך עובדים יחד</div>
-        <h2 id="h-wk">דרכי עבודה.</h2>
-      </div>
-      <div class="tracks">
-        <article class="track main reveal">
-          <span class="tn">מתחילים כאן</span>
-          <h3>העובד הראשון.</h3>
-          <p>עובד דיגיטלי אחד בתפקיד אחד, על מעטפת בסיסית שאני בונה ומתחזק.</p>
-          <p class="terms">מטרות, תוצרים והיקף עבודה מוסכמים מראש.</p>
-        </article>
-        <article class="track reveal">
-          <span class="tn">ממשיכים</span>
-          <h3>צוות שגדל.</h3>
-          <p>מעטפת שוטפת עם תחזוקה, גיבוי ועדכונים, ועובדים נוספים בתפקידים חדשים כשהעסק צריך.</p>
-          <p class="terms">היקף ותחומי אחריות שמגדירים יחד.</p>
-        </article>
-      </div>
-      <p class="big-org reveal">לארגונים גדולים יותר: ליווי טכנולוגי מתמשך, כמו מנהל טכנולוגיה מבחוץ.</p>
     </div>
   </section>
 
@@ -1125,6 +1154,13 @@ section[id],article[id],.anchor{scroll-margin-top:76px}
         <details><summary>צריך להחליף את המערכת שיש לנו?</summary><p>לא בהכרח. מתחילים ממה שכבר עובד אצלכם ומחברים אליו. אם משהו באמת מפריע, נדבר על זה בשיחה.</p></details>
         <details><summary>אפשר להתחיל במשימה אחת?</summary><p>כן. העובד הדיגיטלי הראשון מקבל תפקיד אחד, זה שבוחרים יחד בשיחת ההיכרות. מוסיפים עוד רק כשהעסק צריך.</p></details>
         <details><summary>מה קורה אם מפסיקים?</summary><p>המידע והמערכת שייכים לכם, גם אם מפסיקים. בסיום מעבירים אליכם את הנתונים לפי בקשתכם, והם נמחקים מהשרת תוך 30 יום.</p></details>
+        <details><summary>צריך להקים מערכת לקוחות או שרת חדש?</summary><p>לא תמיד. אם יש לכם מערכת שעובדת, מחברים אליה. אם המידע מפוזר, בונים מערכת לקוחות מהמידע שכבר קיים. את השרת הייעודי אני מקים ומתחזק.</p></details>
+        <details><summary>כמה זמן עד שהעובד הראשון עובד?</summary><p>זה תלוי בהיקף ובמערכות שמחברים. לוח הזמנים מופיע בהצעה שתקבלו אחרי שיחת ההיכרות.</p></details>
+        <details><summary>איפה מדברים עם העובד ביום־יום?</summary><p>בדרך כלל בוואטסאפ, שבו אתם כבר עובדים. את הערוץ קובעים יחד באפיון.</p></details>
+        <details><summary>מה כולל התחזוקה החודשית?</summary><p>תחזוקה שוטפת, גיבוי, עדכונים, אבטחה ותיקון תקלות, וכתובת אחת לשאלות. ההיקף המדויק מופיע בהצעה.</p></details>
+        <details><summary>אפשר להתחיל רק באוטומציה, בלי עובד דיגיטלי?</summary><p>כן. אפשר להתחיל מחיבור בין מערכות או מאוטומציה אחת, ולהוסיף עובד דיגיטלי אחר כך.</p></details>
+        <details><summary>מה קורה אם העובד טועה?</summary><p>הצעות, מסמכים והודעות אישיות יוצאים ללקוח רק אחרי שאישרתם, כך שטעות נתפסת בטיוטה. אם משהו לא עובד כמו שצריך, אני מתקן את ההגדרות, כחלק מהתחזוקה.</p></details>
+        <details><summary>מה צריך מאיתנו?</summary><p>שיחת היכרות, מענה על שאלון האפיון, גישה למערכות שבחרתם לחבר, ומישהו שמאשר טיוטות בהתחלה.</p></details>
         <details><summary>מי רואה את המידע?</summary><p>המידע נשמר על שרת ייעודי לעסק שלכם, בנפרד מעסקים אחרים, עם גיבוי קבוע. הגישה מוגבלת לכם ולי, לצורך תחזוקה בלבד. הפרטים המלאים ב<a href="/privacy/">מדיניות הפרטיות</a>.</p></details>
       </div>
     </div>
@@ -1184,8 +1220,10 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
 /* quote demo: approve / edit are simulated only, nothing is sent */
 (function(){
   var ok=document.getElementById('ok'),ed=document.getElementById('edit'),msg=document.getElementById('simmsg'),f4=document.getElementById('f4');
-  ok.addEventListener('click',function(){f4.classList.add('hit');document.getElementById('f4h').textContent='4. נשלח ומתועד';document.getElementById('f4p').textContent='✓ ההצעה נשלחה ותועדה בכרטיס הלקוח';msg.textContent='הדמיה בלבד: בפועל לא נשלח דבר.';ok.disabled=true;ed.disabled=true});
-  ed.addEventListener('click',function(){msg.textContent='הדמיה בלבד: הטיוטה נפתחת לעריכה לפני השליחה.'});
+  var h4=document.getElementById('f4h'),p4=document.getElementById('f4p'),ag=document.getElementById('again'),tx=document.getElementById('drtxt');
+  ok.addEventListener('click',function(){f4.classList.add('hit');h4.textContent='4. נשלח ומתועד';p4.textContent='✓ ההצעה נשלחה ותועדה בכרטיס הלקוח';msg.textContent='הדמיה בלבד: בפועל לא נשלח דבר.';ok.disabled=true;ed.disabled=true;tx.readOnly=true;ag.hidden=false});
+  ag.addEventListener('click',function(){f4.classList.remove('hit');h4.textContent='4. ממתין לאישור שלכם';p4.textContent='ההצעה לא יוצאת עד שתאשרו.';msg.textContent='';ok.disabled=false;ed.disabled=false;tx.readOnly=false;tx.hidden=true;ag.hidden=true});
+  ed.addEventListener('click',function(){var t=document.getElementById('drtxt');t.hidden=false;t.focus();msg.textContent='הדמיה: אפשר לערוך את הטיוטה כאן, ואז לאשר.'});
 })();
 /* quick check: rule-based, runs only in the browser — nothing is stored or sent */
 (function(){
@@ -1194,7 +1232,7 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
   var next=document.getElementById('qnext'),back=document.getElementById('qback'),
       bar=document.getElementById('qbar'),count=document.getElementById('qcount'),
       need=document.getElementById('qneed'),res=document.getElementById('qres');
-  var NOUN={solo:['לקוחות','לקוח'],biz:['לקוחות','לקוח'],npo:['תורמים ושותפים','תורם ושותף'],gov:['תושבים','תושב']};
+  var NOUN={solo:['לקוחות','לקוח'],biz:['לקוחות','לקוח'],npo:['תורמים, מתנדבים ושותפים','איש קשר'],gov:['תושבים','תושב']};
   var LBL={
     org:{solo:'עצמאי / עסק קטן',biz:'עסק עם צוות',npo:'עמותה או ארגון חברתי',gov:'רשות או גוף ציבורי'},
     size:{1:'1–3 אנשים',2:'4–15 אנשים',3:'16–50 אנשים',4:'יותר מ־50 אנשים'},
@@ -1204,13 +1242,13 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
     tech:{none:'כמעט בלי מערכות',apart:'יש מערכות שלא מחוברות',under:'יש מערכת שלא מנוצלת עד הסוף',tried:'כבר ניסו אוטומציה או AI'}
   };
   var DIRS={
-    inbox:{w:'עובד הפניות',need:'WhatsApp, מייל וטופס באתר',t:'כל הפניות במקום אחד',d:'פניות מ־WhatsApp, מהמייל ומהטלפון נכנסות לרשימה אחת, עם סימון מה טופל ומה עדיין פתוח.',sys:'מרכז את הפניות, מזהה את הנושא ומסמן מה עדיין פתוח',hum:'מחליטים מה לענות ומטפלים',f:'למפות מאיפה מגיעות הפניות היום, ואיך מסמנים מה כבר טופל.'},
-    crm:{w:'עובד הלקוחות',need:'מערכת לקוחות אחת, שנבנית מהמידע שכבר קיים',t:'כרטיס אחד לכל {s}',d:'כל ההיסטוריה של הקשר — פניות, שיחות ומסמכים — במקום אחד, במקום בין אקסל, הודעות וזיכרון.',sys:'שומר את ההיסטוריה ומזכיר מתי לחזור',hum:'מנהלים את הקשר ומחליטים על הצעד הבא',f:'להגדיר אילו פרטים באמת צריך לדעת על כל {s}, ומאיפה הם מגיעים היום.'},
-    docs:{w:'עובד הטיוטות',need:'מחירון, תבניות והצעות קודמות',t:'טיוטות מוכנות לבדיקה',d:'הצעות מחיר ומסמכים שחוזרים על עצמם נבנים מתוך מידע שכבר קיים, ומגיעים אליכם כטיוטה.',sys:'מכין טיוטה מתוך פרטים ומסמכים קודמים',hum:'בודקים, מתקנים ומאשרים לפני שליחה',f:'לאסוף 3–5 הצעות או מסמכים אחרונים ולזהות מה חוזר בהם.'},
-    sync:{w:'עובד העדכונים',need:'המערכות שבהן מקלידים את המידע היום',t:'מזינים פעם אחת',d:'פרט שמוזן במקום אחד מתעדכן בכל מקום שבו הוא נדרש, בלי להקליד אותו שוב.',sys:'מעביר ומעדכן את המידע בין המערכות',hum:'מזינים פעם אחת ובודקים חריגים',f:'לרשום אילו פרטים מוקלדים היום יותר מפעם אחת, ובאילו מקומות.'},
-    dash:{w:'עובד הסיכומים',need:'מקורות הנתונים שאתם כבר עובדים איתם',t:'תמונת מצב שמתעדכנת לבד',d:'המספרים החשובים מרוכזים במסך אחד ומתעדכנים בלי להכין דוח ידני.',sys:'מרכז את הנתונים ומעדכן אותם',hum:'קוראים את התמונה ומקבלים החלטות',f:'לבחור 3–5 שאלות שהייתם רוצים לקבל עליהן תשובה כל שבוע.'},
-    know:{w:'עובד הידע',need:'נהלים, מסמכים ותשובות שכבר קיימים',t:'הידע לא תלוי באדם אחד',d:'נהלים, תשובות ומידע חשוב נגישים לכל הצוות, גם כשמי שיודע לא זמין.',sys:'מאתר תשובות ונהלים מתוך המידע הקיים',hum:'מאשרים את התשובות ומעדכנים את הידע',f:'לרשום את 10 השאלות שהכי הרבה פעמים מופנות לאותו אדם.'},
-    map:{w:'',need:'',t:'מיפוי ותעדוף',d:'לפני שבוחרים כלי, מבינים מה קורה היום ומחליטים מה כדאי לקדם קודם — כולל איפה AI באמת יכול לעזור.',sys:'בשלב הזה עוד לא. קודם מחליטים מה הוא צריך לעשות',hum:'ממפים יחד תהליכים, מידע ומערכות, ומתעדפים',f:'פגישת מיפוי קצרה: אילו תהליכים, מי מעורב ואיפה נמצא המידע.'}
+    inbox:{w:'עובד הפניות',ex:'בבוקר מחכה לכם רשימה: פניות חדשות, מי מחכה לתשובה, ועל מי כדאי לחזור היום.',t:'הפניות במקום אחד',d:'הפניות מהערוצים שלכם נכנסות לרשימה אחת, עם סימון מה טופל ומה עדיין פתוח.',sys:'מרכז את הפניות, מזהה את הנושא ומסמן מה עדיין פתוח',hum:'מחליטים מה לענות ומטפלים',f:'למפות מאיפה מגיעות הפניות היום, ואיך מסמנים מה כבר טופל.'},
+    crm:{w:'עובד הקשר עם {p}',ex:'כשמישהו פונה, יש מולכם כרטיס עם ההיסטוריה שלו, ותזכורת מתי לחזור אליו.',t:'כרטיס אחד לכל {s}',d:'כל ההיסטוריה של הקשר — פניות, שיחות ומסמכים — במקום אחד, במקום בין אקסל, הודעות וזיכרון.',sys:'שומר את ההיסטוריה ומזכיר מתי לחזור',hum:'מנהלים את הקשר ומחליטים על הצעד הבא',f:'להגדיר אילו פרטים באמת צריך לדעת על כל {s}, ומאיפה הם מגיעים היום.'},
+    docs:{w:'עובד הטיוטות',ex:'בקשה להצעה נכנסת, ותוך זמן קצר מחכה לכם טיוטה מבוססת על הצעות קודמות.',t:'טיוטות מוכנות לבדיקה',d:'הצעות מחיר ומסמכים שחוזרים על עצמם נבנים מתוך מידע שכבר קיים, ומגיעים אליכם כטיוטה.',sys:'מכין טיוטה מתוך פרטים ומסמכים קודמים',hum:'בודקים, מתקנים ומאשרים לפני שליחה',f:'לאסוף 3–5 הצעות או מסמכים אחרונים ולזהות מה חוזר בהם.'},
+    sync:{w:'עובד העדכונים',ex:'מקלידים פרט פעם אחת, והוא מופיע בכל מקום שבו צריך אותו.',t:'מזינים פעם אחת',d:'פרט שמוזן במקום אחד מתעדכן בכל מקום שבו הוא נדרש, בלי להקליד אותו שוב.',sys:'מעביר ומעדכן את המידע בין המערכות',hum:'מזינים פעם אחת ובודקים חריגים',f:'לרשום אילו פרטים מוקלדים היום יותר מפעם אחת, ובאילו מקומות.'},
+    dash:{w:'עובד הסיכומים',ex:'פעם בשבוע מגיע אליכם סיכום קצר עם המספרים שחשובים לכם.',t:'תמונת מצב שמתעדכנת לבד',d:'המספרים החשובים מרוכזים במסך אחד ומתעדכנים בלי להכין דוח ידני.',sys:'מרכז את הנתונים ומעדכן אותם',hum:'קוראים את התמונה ומקבלים החלטות',f:'לבחור 3–5 שאלות שהייתם רוצים לקבל עליהן תשובה כל שבוע.'},
+    know:{w:'עובד הידע',ex:'שואלים שאלה, ומקבלים תשובה מתוך הנהלים והמסמכים שלכם.',t:'הידע לא תלוי באדם אחד',d:'נהלים, תשובות ומידע חשוב נגישים לכל הצוות, גם כשמי שיודע לא זמין.',sys:'מאתר תשובות ונהלים מתוך המידע הקיים',hum:'מאשרים את התשובות ומעדכנים את הידע',f:'לרשום את 10 השאלות שהכי הרבה פעמים מופנות לאותו אדם.'},
+    map:{w:'',ex:'',t:'מיפוי ותעדוף',d:'לפני שבוחרים כלי, מבינים מה קורה היום ומחליטים מה כדאי לקדם קודם — כולל איפה AI באמת יכול לעזור.',sys:'בשלב הזה עוד לא. קודם מחליטים מה הוא צריך לעשות',hum:'ממפים יחד תהליכים, מידע ומערכות, ומתעדפים',f:'פגישת מיפוי קצרה: אילו תהליכים, מי מעורב ואיפה נמצא המידע.'}
   };
   var ORDER=['inbox','crm','sync','docs','dash','know','map'];
   var W={
@@ -1270,8 +1308,10 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
       '<p class="r-snap">'+esc(snap)+'</p><h4>כיוונים שמתאימים לכם</h4><ol class="r-dirs">';
     pick.forEach(function(k){var d=DIRS[k];
       h+='<li class="r-dir"><b>'+esc(fill(d.t))+'</b><p>'+esc(fill(d.d))+'</p><dl class="r-roles"><div><dt>העובד</dt><dd>'+esc(d.sys)+'</dd></div><div><dt>אתם</dt><dd>'+esc(d.hum)+'</dd></div></dl></li>'});
-    var d0=DIRS[pick[0]];h+='</ol><h4>העובד הראשון שהייתי מתחיל איתו</h4><div class="r-first">'+(d0.w?'<small>'+esc(d0.w)+'</small><p><b>מה הוא עושה:</b> '+esc(d0.sys)+'.</p><p><b>מה צריך לחבר:</b> '+esc(d0.need)+(src.length?' (אצלכם היום: '+esc(src.join(', '))+')':'')+'.</p><p><b>צעד ראשון:</b> '+esc(fill(d0.f))+'</p>':'<small>קודם מיפוי</small><p>'+esc(fill(d0.f))+'</p>')+'</div>'+
-      '<h4>איך זה יכול להיראות</h4><p class="r-track">'+(ongoing?
+    var d0=DIRS[pick[0]],con=vals('src').filter(function(v){return v!=='paper'}).map(function(v){return LBL.src[v]}),man=vals('src').indexOf('paper')>-1;
+    var need=(con.length?'מה שסימנתם: '+con.join(', '):'')+(man?(con.length?'. ':'')+'מה שרשום היום ידנית יועבר למערכת אחת':'');
+    h+='</ol><h4>העובד הראשון שהייתי מתחיל איתו</h4><div class="r-first">'+(d0.w?'<small>'+esc(fill(d0.w))+'</small><p><b>מה הוא עושה:</b> '+esc(fill(d0.sys))+'.</p>'+(need?'<p><b>מה מחברים:</b> '+esc(need)+'.</p>':'')+'<p><b>צעד ראשון:</b> '+esc(fill(d0.f))+'</p>':'<small>קודם מיפוי</small><p>'+esc(fill(d0.f))+'</p>')+'</div>'+
+      '<h4>איך זה יכול להיראות</h4>'+(d0.ex?'<p class="r-ex">'+esc(fill(d0.ex))+'</p>':'')+'<p class="r-track">'+(ongoing?
         '<strong>צוות שגדל</strong> — יש כאן כמה כיוונים. מתחילים בעובד אחד, ומוסיפים עוד לפי סדר עדיפויות.':
         '<strong>העובד הראשון</strong> — יש כיוון בולט אחד שאפשר להתחיל ממנו.')+
       ' <a href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">לשיחת היכרות של 20 דקות</a></p>';
@@ -1286,11 +1326,13 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
       'כיוונים שעלו: '+pick.map(function(k){return fill(DIRS[k].t)}).join(' · ')+
       (free?'\nבמילים שלי: '+free:'')+'\n\nאשמח לדבר.';
     h+='<div class="r-actions"><a class="btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/972507543510?text='+encodeURIComponent(msg)+'">שלחו לי את האפיון ב־WhatsApp ↗</a>'+
-      '<button type="button" class="q-again" id="qagain">להתחיל מחדש</button></div>'+
+      '<button type="button" class="q-again" id="qcopy">להעתיק את הסיכום</button><button type="button" class="q-again" id="qagain">להתחיל מחדש</button></div><p class="r-copied" id="qcopied" aria-live="polite"></p>'+
       '<p class="r-note">אפיון ראשוני שנוצר אוטומטית מהתשובות בלבד, ואינו מחליף שיחה. שום מידע לא נשמר ולא נשלח — אלא אם תבחרו לשלוח את ההודעה בעצמכם.</p>';
     res.innerHTML=h;form.hidden=true;res.hidden=false;
     document.getElementById('qres-h').focus();
     document.getElementById('quiz').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    document.getElementById('qcopy').addEventListener('click',function(){var o=document.getElementById('qcopied');
+      (navigator.clipboard?navigator.clipboard.writeText(msg):Promise.reject()).then(function(){o.textContent='הסיכום הועתק. שום דבר לא נשלח.'},function(){o.textContent='לא הצלחתי להעתיק. אפשר לסמן את הטקסט ולהעתיק ידנית.'})});
     document.getElementById('qagain').addEventListener('click',function(){
       form.reset();form.querySelectorAll('input').forEach(function(b){b.disabled=false});
       res.hidden=true;res.innerHTML='';form.hidden=false;show(0,true);
