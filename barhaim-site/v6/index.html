@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>בר חיים | מעטפת טכנולוגית ועובדים דיגיטליים לעסקים וארגונים</title>
-<meta name="description" content="מעטפת טכנולוגית מלאה לעסק ולארגון, מהתכנון ועד היום־יום. ומעל הכול, עובדים דיגיטליים שזוכרים את כל מה שאתם שוכחים.">
+<meta name="description" content="אתם מנהלים את העסק. אני דואג לטכנולוגיה. מהמערכות ועד עובדים דיגיטליים שזוכרים את מה ששוכחים.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0d0e10">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/plex-hebrew-400.woff2" crossorigin>
@@ -593,6 +593,53 @@ h2 .lt,.lt{font-weight:300}
 .team-grid .cards4 li{padding:26px 24px}
 .team-vis{margin:0}
 @media(max-width:960px){.team-grid{grid-template-columns:minmax(0,1fr)}.team-grid .cards4{grid-template-columns:minmax(0,1fr)}}
+/* ===== V7 · decisions + review fixes ===== */
+header{position:sticky;top:0;background:rgba(13,14,16,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(42,43,48,.7)}
+header .wrap{height:68px}
+.hero{padding-top:40px}
+.slogan{font-size:15px;font-weight:500;letter-spacing:.02em;color:var(--accent);margin:0 0 18px}
+.hero h1 span{white-space:normal}
+.hero-small{margin:18px 0 0;font-size:15px;color:#bdb8af}
+.hero-small a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.eyebrow,.pn,.sn,.tn,.k2{font-weight:600}
+.eyebrow{font-size:14px}
+.offer .go.st-tag{background:transparent;color:var(--accent-ink);border:1px dashed var(--accent-ink);font-weight:600}
+.acts span{border:0;background:#eee9df;color:#4a463f;font-weight:500;padding:5px 10px}
+.ex li.has-demo a{border:1px solid rgba(200,164,110,.55)}
+.ex li.has-demo i{font-style:normal;color:var(--accent);font-weight:600}
+.ex li.has-demo a:hover{border-color:var(--accent)}
+.rule a{color:var(--accent);white-space:nowrap}
+.control{background:var(--bg2);border-top:1px solid var(--line)}
+.ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.ctl>div{background:var(--card);padding:28px 26px}
+.ctl>div.wait{border:1px solid rgba(200,164,110,.55)}
+.ctl h3{font-size:21px;margin:10px 0 8px}
+.ctl p{color:#bdb8af;font-size:15.5px;line-height:1.7}
+.orgs{background:var(--bg)}
+.orgs-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.org-ex{background:var(--card);padding:32px 30px;border-inline-start:3px solid var(--accent)}
+.org-ex h3{font-size:23px;margin:8px 0 10px}
+.org-ex p{color:#cfcac2;line-height:1.75}
+.org-ex .pain{color:#a8a49c;font-size:16px;line-height:1.7;margin:0 0 10px}
+.org-ex .more{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600}
+.build .steps{margin-top:44px}
+.price{background:var(--card);padding:28px 26px}
+.price p{color:#cfcac2;line-height:1.75}
+.price .own{color:var(--text);font-weight:600;margin-top:10px}
+.faq{background:var(--bg2);border-top:1px solid var(--line)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.qa details{border-bottom:1px solid var(--line);padding:18px 0}
+.qa summary{cursor:pointer;font-size:18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:'+';color:var(--accent);font-weight:400}
+.qa details[open] summary::after{content:'−'}
+.qa p{color:#bdb8af;margin:10px 0 0;line-height:1.75}
+.qa a{color:var(--accent)}
+.channels li.main a{background:var(--accent);color:#0d0e10;font-weight:600;border-color:var(--accent)}
+.channels li.main a span{color:#0d0e10}
+.r-first p{margin:6px 0}
+@media(max-width:960px){.ctl,.orgs-grid,.faq-grid{grid-template-columns:minmax(0,1fr)}.orgs-grid,.faq-grid{gap:24px}header .wrap{height:60px}}
+section[id],article[id],.anchor{scroll-margin-top:76px}
 </style>
 </head>
 <body>
@@ -607,7 +654,8 @@ h2 .lt,.lt{font-weight:300}
         <li><a href="#examples">דוגמאות</a></li>
         <li><a href="#check">בדיקה מהירה</a></li>
         <li><a href="#about">אודות</a></li>
-        <li><a href="#contact">יצירת קשר</a></li>
+        <li><a href="#faq">שאלות</a></li>
+        <li><a href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">שיחת היכרות</a></li>
       </ul>
     </nav>
   </div>
@@ -618,13 +666,15 @@ h2 .lt,.lt{font-weight:300}
     <div class="wrap hero-grid solo">
       <div class="hero-panel">
         <div>
-          <h1 id="h1"><span>להבין את המורכבות.</span><span>ליצור בהירות.</span></h1>
-          <p class="lead">מעטפת טכנולוגית מלאה לעסק ולארגון, מהתכנון ועד היום־יום. ומעל הכול, עובדים דיגיטליים שזוכרים את כל מה שאתם שוכחים.</p>
+          <p class="slogan">להבין את המורכבות. ליצור בהירות.</p>
+          <h1 id="h1"><span>אתם מנהלים את העסק.</span><span>אני דואג לטכנולוגיה.</span></h1>
+          <p class="lead">מהמערכות ועד עובדים דיגיטליים שזוכרים את מה ששוכחים.</p>
         </div>
         <div class="hero-actions">
-          <a class="btn-primary" href="#contact">לקבוע שיחת אבחון של 20 דקות <span aria-hidden="true">←</span></a>
+          <a class="btn-primary" href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">שיחת היכרות חינם · 20 דקות <span aria-hidden="true">←</span></a>
           <a class="btn-line" href="#check">בדיקה מהירה · 6 שאלות</a>
         </div>
+        <p class="hero-small">בלי עלות, בוואטסאפ או בטלפון. לעסקים קטנים, <a href="#orgs">ולעמותות וארגונים</a>.</p>
       </div>
     </div>
   </section>
@@ -638,7 +688,7 @@ h2 .lt,.lt{font-weight:300}
       <ol class="stack reveal">
         <li><div class="vis" aria-hidden="true">
             <div class="pm"><span>פנייה</span><i>←</i><span class="x">הצעה</span><i>←</i><span>תשלום</span></div>
-            <p class="pm-cap">כאן זה נתקע</p>
+            <p class="pm-cap">המיפוי מראה איפה זה נתקע</p>
           </div><span class="pn">01</span><h3>תוכנית ברורה</h3><p>ממפים איך עובדים היום, ומחליטים מה לשנות קודם.</p></li>
         <li><div class="vis" aria-hidden="true">
             <div class="nums3"><div><b>7</b><span>פניות פתוחות</span></div><div><b>3</b><span>הצעות ממתינות</span></div><div><b>12</b><span>נסגרו החודש</span></div></div>
@@ -649,9 +699,32 @@ h2 .lt,.lt{font-weight:300}
         <li class="top"><a href="#team"><div class="vis" aria-hidden="true">
             <div class="mini-b">הכנתי טיוטה לנועה. לשלוח?</div>
             <div class="mini-a"><span>אישור</span><span>עריכה</span></div>
-          </div><span class="pn">04</span><h3>ומעל הכול, עובדים דיגיטליים</h3><p>סוכנים חכמים שעושים את העבודה שנופלת.</p><i>איך זה עובד ↓</i></a></li>
+          </div><span class="pn">04</span><h3>ומעל הכול, עובדים דיגיטליים</h3><p>סוכנים חכמים שמטפלים בפניות, במעקבים ובתזכורות.</p><i>איך זה עובד ↓</i></a></li>
       </ol>
       <p class="team-more reveal">אני האחראי על כל הטכנולוגיה, כדי שאתם תוכלו לעבוד.</p>
+    </div>
+  </section>
+
+  <section id="about" class="gold" aria-labelledby="h-ab">
+    <div class="wrap about-grid">
+      <figure class="portrait reveal">
+        <picture>
+          <source type="image/webp" srcset="../assets/erez-480.webp 480w, ../assets/erez-800.webp 800w, ../assets/erez-1200.webp 1200w" sizes="(max-width: 960px) 92vw, 420px">
+          <img src="../assets/erez-800.jpg" width="800" height="1000" alt="ארז בר חיים, מייסד בר חיים" decoding="async">
+        </picture>
+      </figure>
+      <div class="about-text reveal">
+        <div class="eyebrow">מי מוביל את העבודה</div>
+        <h2 id="h-ab">ארז בר חיים.</h2>
+        <p class="role">מייסד בר חיים · ייעוץ אסטרטגי וטכנולוגי</p>
+        <p class="about-lead">אני מאפיין ובונה מערכות מידע, אוטומציות ועובדים דיגיטליים לעסקים ולארגונים, ומתחזק אותם לאורך זמן. אני מוביל כל פרויקט באופן אישי, ומשלב אנשי מקצוע נוספים לפי הצורך.</p>
+        <p class="body">הגעתי לטכנולוגיה מעבודה עם אנשים וארגונים, בעשייה ציבורית, במחקר ובייעוץ אסטרטגי.</p>
+        <div class="nums">
+          <div class="num"><b>3M+</b><span>רשומות מידע במערכות שאפיינתי ובניתי</span></div>
+          <div class="num"><b>15+</b><span>שנות ניסיון בעשייה ציבורית, קמפיינים, מחקר, ייעוץ אסטרטגי ומערכות מידע</span></div>
+        </div>
+        <p class="edu">תואר ראשון בפרסום ותקשורת שיווקית · תואר שני במדיניות ציבורית, האוניברסיטה העברית בירושלים</p>
+      </div>
     </div>
   </section>
 
@@ -687,7 +760,7 @@ h2 .lt,.lt{font-weight:300}
           </div>
           <div class="offer a3">
             <div><span class="k">הצעה פתוחה</span><b>סדנה לצוות · 20 משתתפים</b><p>טיוטה מוכנה לבדיקה, על בסיס ההזמנה ממרץ</p></div>
-            <span class="go a4">לבדיקת הטיוטה</span>
+            <span class="go st-tag a4">ממתינה לבדיקה שלכם</span>
           </div>
         </div>
         <figcaption class="hero-note">ככה נראה לקוח אחרי שהעובד הדיגיטלי אסף עליו הכול מהוואטסאפ, מהמייל ומהמסמכים. כרטיס לדוגמה, הנתונים בדויים.</figcaption>
@@ -708,19 +781,17 @@ h2 .lt,.lt{font-weight:300}
     <div class="wrap">
       <div class="head2 reveal">
         <div><div class="eyebrow">המידע קיים. העבודה עדיין מסתבכת.</div><h2 id="h-ex">מה עובד כזה יכול לעשות<br><span class="lt">אצלכם, לדוגמה.</span></h2></div>
-        <p class="lead">מה נופל היום, ומה העובד עושה.</p>
+        <p class="lead">מה מסתבך היום, ומה העובד הדיגיטלי עושה. שלוש הראשונות עם הדגמה.</p>
       </div>
       <ol class="ex reveal">
-        <li><a href="#p1"><b>פניות הולכות לאיבוד</b><span>מרכז פניות מוואטסאפ, מייל וטופס לרשימה אחת עם סטטוס, ומזכיר על מי שלא קיבל תשובה.</span><i>להדגמה ↓</i></a></li>
+        <li class="has-demo"><a href="#p1"><b>פניות הולכות לאיבוד</b><span>מרכז פניות מוואטסאפ, מייל וטופס לרשימה אחת עם סטטוס, ומזכיר על מי שלא קיבל תשובה.</span><i>לראות איך זה עובד ↓</i></a></li>
+        <li class="has-demo"><a href="#p2"><b>אותה עבודה, שוב ושוב</b><span>מכין טיוטות של הצעות ומסמכים מהמידע הקיים, לאישור שלכם.</span><i>לראות איך זה עובד ↓</i></a></li>
+        <li class="has-demo"><a href="#p3"><b>הכול נמצא בראש של מישהו</b><span>עונה על שאלות מתוך המידע ושולח סיכום יומי של מה פתוח.</span><i>לראות איך זה עובד ↓</i></a></li>
         <li><div><b>הצעות מחיר שלא נענו</b><span>מזכיר לחזור ללקוח אחרי כמה ימים ומכין נוסח.</span></div></li>
-        <li><a href="#p2"><b>אותה עבודה, שוב ושוב</b><span>מכין טיוטות של הצעות ומסמכים מהמידע הקיים, לאישור שלכם.</span><i>להדגמה ↓</i></a></li>
-        <li><a href="#p3"><b>הכול נמצא בראש של מישהו</b><span>עונה על שאלות מתוך המידע ושולח סיכום יומי של מה פתוח.</span><i>להדגמה ↓</i></a></li>
-        <li><div><b>תזכורות ללקוחות נשלחות ידנית</b><span>שולח תזכורת לפני פגישה או אירוע, ובקשה לחוות דעת אחרי עבודה.</span></div></li>
-        <li><div><b>הרשמה לאירועים מפוזרת</b><span>מחבר הרשמה, תשלום ותזכורות, ומראה מי מגיע.</span></div></li>
+        <li><div><b>תזכורות ללקוחות נשלחות ידנית</b><span>שולח תזכורת לפני פגישה, ובקשה לחוות דעת אחרי עבודה.</span></div></li>
         <li><div><b>תשלומים שמתעכבים</b><span>מסמן מי עוד לא שילם ומכין תזכורת, לאישור שלכם.</span></div></li>
-        <li><div><b>תמונות מעבודות נשארות בטלפון</b><span>מתייק אותן לתיק של כל לקוח ומכין טיוטה לפוסט.</span></div></li>
       </ol>
-      <p class="rule reveal">העובדים מכינים, מסכמים ומזכירים. שום דבר לא יוצא ללקוח בלי אישור שלכם.</p>
+      <p class="rule reveal">העובדים הדיגיטליים מכינים, מסכמים ומזכירים. שום דבר לא יוצא ללקוח בלי אישור שלכם, חוץ ממענים קבועים שאישרתם מראש. <a href="#control">מה זה אומר בפועל ↓</a></p>
     </div>
   </section>
 
@@ -786,7 +857,7 @@ h2 .lt,.lt{font-weight:300}
             <p class="sol">מכין טיוטה מתוך מה שכבר ידוע: פרטי הלקוח, ההזמנה הקודמת והמחירון. אתם בודקים ומאשרים.</p>
             <dl class="roles">
             <div><dt class="r-sys">העובד</dt><dd>מכין טיוטה ומתעד</dd></div>
-            <div><dt class="r-you">אתם</dt><dd>בודקים ומאשרים. שום דבר לא נשלח בלי אישור</dd></div>
+            <div><dt class="r-you">אתם</dt><dd>בודקים ומאשרים. ההצעה לא נשלחת בלי אישור</dd></div>
           </dl>
             <span class="tag">דוגמה להמחשה · הנתונים בדויים</span>
           </div>
@@ -797,7 +868,7 @@ h2 .lt,.lt{font-weight:300}
             <li class="f"><span class="actor a-human">אתם</span><div><b>3. בודקים ומאשרים</b>
               <div class="approve" role="group" aria-label="פעולות על הטיוטה (הדמיה)"><button type="button" id="ok">אישור ושליחה</button><button type="button" class="sec" id="edit">עריכת הטיוטה</button></div>
               <p class="sim" id="simmsg" aria-live="polite"></p></div></li>
-            <li class="f" id="f4"><span class="actor a-system">העובד</span><div><b>4. נשלח ומתועד</b><p class="done">✓ ההצעה נשלחה ותועדה בכרטיס הלקוח</p></div></li>
+            <li class="f" id="f4"><span class="actor a-system">העובד</span><div><b id="f4h">4. ממתין לאישור שלכם</b><p class="done" id="f4p">ההצעה לא יוצאת עד שתאשרו.</p></div></li>
           </ol>
           <div class="branch"><span class="actor a-system">העובד</span><span>בקשה להנחה חריגה</span><span aria-hidden="true">←</span><span>מועברת לאישור מנהל</span></div>
           </div>
@@ -823,7 +894,7 @@ h2 .lt,.lt{font-weight:300}
           </div>
           <div class="stage">
           <div class="ui chat">
-            <div class="chat-h"><span class="av" aria-hidden="true">ע</span><div><b>העוזר של העסק</b><small>מחובר למידע של העסק</small></div></div>
+            <div class="chat-h"><span class="av" aria-hidden="true">ע</span><div><b>העובד הדיגיטלי</b><small>מחובר למידע של העסק</small></div></div>
             <div class="chat-b" id="chatb" aria-live="polite">
               <p class="me">מה מחכה לי היום?</p>
               <div class="bot">שלושה דברים:
@@ -832,7 +903,7 @@ h2 .lt,.lt{font-weight:300}
                   <li><b>אבי כהן</b> מחכה לתשובה כבר 4 ימים.</li>
                   <li><b>2 חשבוניות</b> מוכנות לשליחה.</li>
                 </ul>
-                <div class="acts"><span class="p">לפתוח את הטיוטה</span><span>להזכיר לי מחר</span></div>
+                <div class="acts"><span>הטיוטה מחכה לבדיקה</span></div>
               </div>
             </div>
             <div class="qs" role="group" aria-label="שאלות לדוגמה">
@@ -846,7 +917,38 @@ h2 .lt,.lt{font-weight:300}
         </div>
       </article>
 
-      <p class="demo-cta reveal"><a href="#contact">יש לכם עבודה אחרת שנופלת? ספרו לי, ונבנה לה עובד. <span aria-hidden="true">←</span></a></p>
+      <p class="demo-cta reveal"><a href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">יש משימה אחרת שמעיקה עליכם? ספרו לי, ונבנה לה עובד דיגיטלי. <span aria-hidden="true">←</span></a></p>
+    </div>
+  </section>
+
+  <section id="control" class="control" aria-labelledby="h-cl">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow">אתם בשליטה</div>
+        <h2 id="h-cl">מה העובד עושה לבד,<br><span class="lt">ומה מחכה לכם.</span></h2>
+      </div>
+      <div class="ctl reveal">
+        <div><span class="pn">מה מחברים</span><h3>רק את מה שתבחרו.</h3><p>וואטסאפ, מייל, יומן, חשבוניות או מערכת הלקוחות. אפשר להתחיל בחיבור אחד ולהוסיף אחר כך.</p></div>
+        <div><span class="pn">מה הוא עושה לבד</span><h3>מסדר, מסכם ומזכיר.</h3><p>מרכז פניות, מעדכן רשימות, מכין טיוטות ושולח לכם תזכורות. ללקוחות הוא עונה לבד רק בנושאים שאישרתם מראש.</p></div>
+        <div class="wait"><span class="pn">מה מחכה לאישור</span><h3>כל השאר.</h3><p>הודעה, הצעת מחיר או מסמך שיוצאים ללקוח. אתם רואים את הטיוטה, מתקנים ומאשרים.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="orgs" class="orgs" aria-labelledby="h-or">
+    <div class="wrap orgs-grid">
+      <div class="reveal">
+        <div class="eyebrow">לעמותות וארגונים</div>
+        <h2 id="h-or">אותה מעטפת,<br><span class="lt">מותאמת לארגון.</span></h2>
+        <p class="lead">גם בעמותה או בארגון, מעט אנשים עושים הרבה: מתנדבים, תורמים, משתתפים ואירועים. המעטפת והעובדים הדיגיטליים נבנים סביב העבודה הזו.</p>
+      </div>
+      <article class="org-ex reveal">
+        <span class="pn">דוגמה</span>
+        <h3>הרשמה לאירוע.</h3>
+        <p class="pain">ההרשמה בטופס אחד, התשלום במקום אחר, והתזכורות נשלחות ידנית. ביום האירוע לא ברור מי מגיע.</p>
+        <p>העובד הדיגיטלי מחבר את ההרשמה, התשלום והתזכורות, מראה מי נרשם, מי שילם ומי אישר הגעה, ומכין תזכורת לאישור שלכם.</p>
+        <a class="more" href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">לשיחת היכרות ←</a>
+      </article>
     </div>
   </section>
 
@@ -935,7 +1037,7 @@ h2 .lt,.lt{font-weight:300}
             </div>
             <label class="q-free" for="qfree">במשפט אחד: מה הייתם רוצים שיעבוד טוב יותר? <span>(רשות)</span></label>
             <textarea id="qfree" name="free" rows="2" maxlength="280" aria-describedby="qfree-note"></textarea>
-            <p class="q-hint" id="qfree-note">לא נשמר ולא נשלח. יתווסף להודעה רק אם תבחרו לשלוח אותה בעצמכם.</p>
+            <p class="q-hint" id="qfree-note">בלי שמות, טלפונים או מידע אישי, בבקשה. לא נשמר ולא נשלח, ויתווסף להודעה רק אם תבחרו לשלוח אותה בעצמכם.</p>
           </fieldset>
 
           <div class="q-nav">
@@ -953,22 +1055,24 @@ h2 .lt,.lt{font-weight:300}
   <section id="build" class="build" aria-labelledby="h-bd">
     <div class="wrap">
       <div class="reveal">
-        <div class="eyebrow">מה מקבלים</div>
-        <h2 id="h-bd">העובד הראשון.</h2>
+        <div class="eyebrow">מה מקבלים ואיך</div>
+        <h2 id="h-bd">העובד הראשון,<br><span class="lt">בארבעה שלבים.</span></h2>
       </div>
+      <ol class="steps reveal">
+        <li><span class="sn">01</span><h3>מקשיבים</h3><p>שיחת היכרות של 20 דקות, בלי עלות. בוחרים את המשימה שהכי מעיקה עליכם היום.</p></li>
+        <li><span class="sn">02</span><h3>ממקדים</h3><p>אפיון קצר: שאלון ומיפוי של איך העבודה הזו נעשית היום.</p></li>
+        <li><span class="sn">03</span><h3>בונים</h3><p>המעטפת הבסיסית ועובד דיגיטלי ראשון בתפקיד אחד, לפי איך שאתם עובדים.</p></li>
+        <li><span class="sn">04</span><h3>מלווים</h3><p>הדרכה וליווי עד שזה עובד ביום־יום. אחר כך תחזוקה, גיבוי ועדכונים.</p></li>
+      </ol>
       <div class="pkg reveal">
-        <ol class="pkg-list">
-          <li><b>שיחת אבחון של 20 דקות, בלי עלות.</b> בוחרים את העבודה שהכי נופלת אצלכם היום.</li>
-          <li><b>אפיון קצר.</b> שאלון ומיפוי של איך העבודה הזו נעשית היום.</li>
-          <li><b>המעטפת הבסיסית.</b> מערכת לקוחות מהמידע שכבר קיים, חיבור לוואטסאפ ולמערכות שבחרתם, ושרת ייעודי לעסק.</li>
-          <li><b>עובד ראשון בתפקיד אחד,</b> זה שנבחר באבחון.</li>
-          <li><b>הדרכה וליווי עד שזה עובד ביום־יום.</b> אחר כך תחזוקה, גיבוי ועדכונים.</li>
-        </ol>
+        <div class="price">
+          <span class="k2">כמה זה עולה</span>
+          <p>המחיר תלוי בהיקף: כמה עובדים, כמה מערכות וכמה ליווי. יש תשלום חד־פעמי על ההקמה ותשלום חודשי על התחזוקה. אחרי שיחת ההיכרות תקבלו הצעה מסודרת עם תכולה, מחיר ולוח זמנים.</p>
+          <p class="own">המידע והמערכת שייכים לכם, גם אם מפסיקים.</p>
+        </div>
         <aside class="pkg-end">
-          <div class="vis" aria-hidden="true"><div class="pm"><span>פנייה</span><i>←</i><span class="x">הצעה</span><i>←</i><span>תשלום</span></div>
-            <p class="pm-cap">כאן זה נתקע</p></div>
           <span class="k2">מה יש לכם ביד בסוף</span>
-          <p>עובד נוסף שעושה כל יום עבודה מוגדרת אחת, על תשתית שאתם לא צריכים לנהל בעצמכם.</p>
+          <p>עובד דיגיטלי שעושה כל יום עבודה מוגדרת אחת, על תשתית שאתם לא צריכים לנהל בעצמכם.</p>
           <span class="k2">אחר כך</span>
           <p>מוסיפים עובדים בתפקידים נוספים, לפי מה שהעסק צריך.</p>
         </aside>
@@ -978,47 +1082,9 @@ h2 .lt,.lt{font-weight:300}
         <li><b>מערכת לקוחות אחת</b>כל הלקוחות, הפניות וההיסטוריה במקום אחד.</li>
         <li><b>חיבור למה שכבר יש</b>וואטסאפ, חשבוניות, יומן.</li>
         <li><b>שרת ייעודי לעסק</b>עם גיבוי ועדכונים.</li>
-        <li><b>כתובת קבועה</b>לכל שאלה טכנולוגית.</li>
+        <li><b>איש קשר אחד</b>לכל שאלה טכנולוגית פונים אליי.</li>
       </ul>
       <p class="who reveal">את העבודה מוביל ארז בר חיים באופן אישי, בשילוב אנשי מקצוע נוספים לפי צורכי הפרויקט.</p>
-    </div>
-  </section>
-
-  <section class="path" aria-labelledby="h-ap">
-    <div class="wrap">
-      <div class="reveal">
-        <div class="eyebrow">הדרך</div>
-        <h2 id="h-ap">קודם מבינים.<br><span class="lt">אחר כך בונים.</span></h2>
-      </div>
-      <ol class="steps reveal">
-        <li><span class="sn">01</span><h3>מקשיבים</h3><p>שיחת אבחון: איך עובדים היום, ומה הכי נופל.</p></li>
-        <li><span class="sn">02</span><h3>ממקדים</h3><p>בוחרים את העובד הראשון ואת התפקיד שלו.</p></li>
-        <li><span class="sn">03</span><h3>בונים</h3><p>את המעטפת ואת העובד, לפי איך שאתם עובדים.</p></li>
-        <li><span class="sn">04</span><h3>מלווים</h3><p>תחזוקה שוטפת, ומוסיפים עובדים לפי הצורך.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="about" class="gold" aria-labelledby="h-ab">
-    <div class="wrap about-grid">
-      <figure class="portrait reveal">
-        <picture>
-          <source type="image/webp" srcset="../assets/erez-480.webp 480w, ../assets/erez-800.webp 800w, ../assets/erez-1200.webp 1200w" sizes="(max-width: 960px) 92vw, 420px">
-          <img src="../assets/erez-800.jpg" width="800" height="1000" alt="ארז בר חיים, מייסד בר חיים" loading="lazy" decoding="async">
-        </picture>
-      </figure>
-      <div class="about-text reveal">
-        <div class="eyebrow">מי מוביל את העבודה</div>
-        <h2 id="h-ab">ארז בר חיים.</h2>
-        <p class="role">מייסד בר חיים · ייעוץ אסטרטגי וטכנולוגי</p>
-        <p class="about-lead">הדרך שלי לטכנולוגיה התחילה בעבודה עם אנשים וארגונים: בעשייה הציבורית, בקמפיינים, במחקר ובייעוץ אסטרטגי.</p>
-        <p class="body">היום אני מחבר את הניסיון הזה עם בניית מערכות מידע, אוטומציה ו־AI. אני מוביל כל פרויקט באופן אישי, ומשלב אנשי מקצוע נוספים לפי הצורך.</p>
-        <div class="nums">
-          <div class="num"><b>15+</b><span>שנות ניסיון בעשייה ציבורית, קמפיינים, מחקר, ייעוץ אסטרטגי ומערכות מידע</span></div>
-          <div class="num"><b>3M+</b><span>רשומות מידע במערכות שאפיינתי ובניתי</span></div>
-        </div>
-        <p class="edu">תואר ראשון בפרסום ותקשורת שיווקית · תואר שני במדיניות ציבורית, האוניברסיטה העברית בירושלים</p>
-      </div>
     </div>
   </section>
 
@@ -1032,7 +1098,7 @@ h2 .lt,.lt{font-weight:300}
         <article class="track main reveal">
           <span class="tn">מתחילים כאן</span>
           <h3>העובד הראשון.</h3>
-          <p>עובד אחד בתפקיד אחד, על מעטפת בסיסית שאני בונה ומתחזק. מתחילים מהעבודה שהכי נופלת אצלכם היום.</p>
+          <p>עובד דיגיטלי אחד בתפקיד אחד, על מעטפת בסיסית שאני בונה ומתחזק.</p>
           <p class="terms">מטרות, תוצרים והיקף עבודה מוסכמים מראש.</p>
         </article>
         <article class="track reveal">
@@ -1042,7 +1108,22 @@ h2 .lt,.lt{font-weight:300}
           <p class="terms">היקף ותחומי אחריות שמגדירים יחד.</p>
         </article>
       </div>
-      <p class="big-org reveal">לארגונים גדולים יותר: ליווי טכנולוגי מתמשך, <span class="ltr">CTO as a Service</span>.</p>
+      <p class="big-org reveal">לארגונים גדולים יותר: ליווי טכנולוגי מתמשך, כמו מנהל טכנולוגיה מבחוץ.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="h-fq">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <div class="eyebrow">שאלות נפוצות</div>
+        <h2 id="h-fq">לפני שמדברים.</h2>
+      </div>
+      <div class="qa reveal">
+        <details><summary>צריך להחליף את המערכת שיש לנו?</summary><p>לא בהכרח. מתחילים ממה שכבר עובד אצלכם ומחברים אליו. אם משהו באמת מפריע, נדבר על זה בשיחה.</p></details>
+        <details><summary>אפשר להתחיל במשימה אחת?</summary><p>כן. העובד הדיגיטלי הראשון מקבל תפקיד אחד, זה שבוחרים יחד בשיחת ההיכרות. מוסיפים עוד רק כשהעסק צריך.</p></details>
+        <details><summary>מה קורה אם מפסיקים?</summary><p>המידע והמערכת שייכים לכם, גם אם מפסיקים. בסיום מעבירים אליכם את הנתונים לפי בקשתכם, והם נמחקים מהשרת תוך 30 יום.</p></details>
+        <details><summary>מי רואה את המידע?</summary><p>המידע נשמר על שרת ייעודי לעסק שלכם, בנפרד מעסקים אחרים, עם גיבוי קבוע. הגישה מוגבלת לכם ולי, לצורך תחזוקה בלבד. הפרטים המלאים ב<a href="/privacy/">מדיניות הפרטיות</a>.</p></details>
+      </div>
     </div>
   </section>
 
@@ -1051,11 +1132,11 @@ h2 .lt,.lt{font-weight:300}
       <div class="reveal">
         <div class="eyebrow">יצירת קשר</div>
         <h2 id="h-ct">מה הייתם נותנים לעובד נוסף לעשות?</h2>
-        <p class="lead">20 דקות, בלי עלות. נמצא יחד את העבודה הראשונה שכדאי להעביר לעובד דיגיטלי.</p>
+        <p class="lead">שיחת היכרות של 20 דקות, בלי עלות. נמצא יחד את המשימה הראשונה שכדאי להעביר לעובד דיגיטלי.</p>
         <p class="check-link"><a href="#check">עוד לא בטוחים איך לנסח? התחילו בבדיקה המהירה <span aria-hidden="true">←</span></a></p>
       </div>
       <ul class="channels reveal">
-        <li><a href="https://wa.me/972507543510" target="_blank" rel="noopener noreferrer">שלחו הודעה ב־WhatsApp<span>↗</span></a></li>
+        <li class="main"><a href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">לקבוע שיחת היכרות ב־WhatsApp<span>↗</span></a></li>
         <li><a href="mailto:Erez@barhaim.co.il">כתבו לי במייל<span><bdi>Erez@barhaim.co.il</bdi></span></a></li>
         <li><a href="tel:+972507543510">חייגו<span><bdi>050-7543510</bdi></span></a></li>
       </ul>
@@ -1089,8 +1170,8 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
 (function(){
   var box=document.getElementById('chatb'),btns=document.querySelectorAll('.qs button');
   var A=[box.innerHTML,
-    '<p class="me">תנסח הודעה לאבי</p><div class="bot">הנה טיוטה:<div class="draftq">היי אבי, רציתי לוודא שקיבלת את פרטי ההצעה. אשמח לענות על כל שאלה, ואם מתאים, לקבוע שיחה קצרה השבוע.</div><div class="acts"><span class="p">לשלוח</span><span>לערוך</span></div></div>',
-    '<p class="me">כמה סדנאות מכרנו החודש?</p><div class="bot">החודש נסגרו <b>5 סדנאות</b>, לעומת 3 בחודש שעבר.<ul><li>3 מלקוחות חוזרים</li><li>2 מפניות חדשות דרך WhatsApp</li></ul><div class="acts"><span>להציג לפי לקוח</span></div></div>'];
+    '<p class="me">תנסח הודעה לאבי</p><div class="bot">הנה טיוטה:<div class="draftq">היי אבי, רציתי לוודא שקיבלת את פרטי ההצעה. אשמח לענות על כל שאלה, ואם מתאים, לקבוע שיחה קצרה השבוע.</div><div class="acts"><span>נשלח רק אחרי שתאשרו</span></div></div>',
+    '<p class="me">כמה סדנאות מכרנו החודש?</p><div class="bot">החודש נסגרו <b>5 סדנאות</b>, לעומת 3 בחודש שעבר.<ul><li>3 מלקוחות חוזרים</li><li>2 מפניות חדשות דרך WhatsApp</li></ul></div>'];
   btns.forEach(function(b){b.addEventListener('click',function(){
     btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
     box.innerHTML=A[+b.dataset.q];
@@ -1100,7 +1181,7 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
 /* quote demo: approve / edit are simulated only, nothing is sent */
 (function(){
   var ok=document.getElementById('ok'),ed=document.getElementById('edit'),msg=document.getElementById('simmsg'),f4=document.getElementById('f4');
-  ok.addEventListener('click',function(){f4.classList.add('hit');msg.textContent='הדמיה בלבד: ההצעה סומנה כנשלחה. בפועל לא נשלח דבר.';ok.disabled=true;ed.disabled=true});
+  ok.addEventListener('click',function(){f4.classList.add('hit');document.getElementById('f4h').textContent='4. נשלח ומתועד';document.getElementById('f4p').textContent='✓ ההצעה נשלחה ותועדה בכרטיס הלקוח';msg.textContent='הדמיה בלבד: בפועל לא נשלח דבר.';ok.disabled=true;ed.disabled=true});
   ed.addEventListener('click',function(){msg.textContent='הדמיה בלבד: הטיוטה נפתחת לעריכה לפני השליחה.'});
 })();
 /* quick check: rule-based, runs only in the browser — nothing is stored or sent */
@@ -1120,13 +1201,13 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
     tech:{none:'כמעט בלי מערכות',apart:'יש מערכות שלא מחוברות',under:'יש מערכת שלא מנוצלת עד הסוף',tried:'כבר ניסו אוטומציה או AI'}
   };
   var DIRS={
-    inbox:{t:'כל הפניות במקום אחד',d:'פניות מ־WhatsApp, מהמייל ומהטלפון נכנסות לרשימה אחת, עם סימון מה טופל ומה עדיין פתוח.',sys:'מרכזת את הפניות, מזהה את הנושא ומסמנת מה עדיין פתוח',hum:'מחליטים מה לענות ומטפלים',f:'למפות מאיפה מגיעות הפניות היום, ואיך מסמנים מה כבר טופל.'},
-    crm:{t:'כרטיס אחד לכל {s}',d:'כל ההיסטוריה של הקשר — פניות, שיחות ומסמכים — במקום אחד, במקום בין אקסל, הודעות וזיכרון.',sys:'שומרת את ההיסטוריה ומזכירה מתי לחזור',hum:'מנהלים את הקשר ומחליטים על הצעד הבא',f:'להגדיר אילו פרטים באמת צריך לדעת על כל {s}, ומאיפה הם מגיעים היום.'},
-    docs:{t:'טיוטות מוכנות לבדיקה',d:'הצעות מחיר ומסמכים שחוזרים על עצמם נבנים מתוך מידע שכבר קיים, ומגיעים אליכם כטיוטה.',sys:'מכינה טיוטה מתוך פרטים ומסמכים קודמים',hum:'בודקים, מתקנים ומאשרים לפני שליחה',f:'לאסוף 3–5 הצעות או מסמכים אחרונים ולזהות מה חוזר בהם.'},
-    sync:{t:'מזינים פעם אחת',d:'פרט שמוזן במקום אחד מתעדכן בכל מקום שבו הוא נדרש, בלי להקליד אותו שוב.',sys:'מעבירה ומעדכנת את המידע בין המערכות',hum:'מזינים פעם אחת ובודקים חריגים',f:'לרשום אילו פרטים מוקלדים היום יותר מפעם אחת, ובאילו מקומות.'},
-    dash:{t:'תמונת מצב שמתעדכנת לבד',d:'המספרים החשובים מרוכזים במסך אחד ומתעדכנים בלי להכין דוח ידני.',sys:'מרכזת את הנתונים ומעדכנת אותם',hum:'קוראים את התמונה ומקבלים החלטות',f:'לבחור 3–5 שאלות שהייתם רוצים לקבל עליהן תשובה כל שבוע.'},
-    know:{t:'הידע לא תלוי באדם אחד',d:'נהלים, תשובות ומידע חשוב נגישים לכל הצוות, גם כשמי שיודע לא זמין.',sys:'מאתרת תשובות ונהלים מתוך המידע הקיים',hum:'מאשרים את התשובות ומעדכנים את הידע',f:'לרשום את 10 השאלות שהכי הרבה פעמים מופנות לאותו אדם.'},
-    map:{t:'מיפוי ותעדוף',d:'לפני שבוחרים כלי, מבינים מה קורה היום ומחליטים מה כדאי לקדם קודם — כולל איפה AI באמת יכול לעזור.',sys:'בשלב הזה עוד לא — קודם מחליטים מה היא צריכה לעשות',hum:'ממפים יחד תהליכים, מידע ומערכות, ומתעדפים',f:'פגישת מיפוי קצרה: אילו תהליכים, מי מעורב ואיפה נמצא המידע.'}
+    inbox:{w:'עובד הפניות',need:'WhatsApp, מייל וטופס באתר',t:'כל הפניות במקום אחד',d:'פניות מ־WhatsApp, מהמייל ומהטלפון נכנסות לרשימה אחת, עם סימון מה טופל ומה עדיין פתוח.',sys:'מרכז את הפניות, מזהה את הנושא ומסמן מה עדיין פתוח',hum:'מחליטים מה לענות ומטפלים',f:'למפות מאיפה מגיעות הפניות היום, ואיך מסמנים מה כבר טופל.'},
+    crm:{w:'עובד הלקוחות',need:'מערכת לקוחות אחת, שנבנית מהמידע שכבר קיים',t:'כרטיס אחד לכל {s}',d:'כל ההיסטוריה של הקשר — פניות, שיחות ומסמכים — במקום אחד, במקום בין אקסל, הודעות וזיכרון.',sys:'שומר את ההיסטוריה ומזכיר מתי לחזור',hum:'מנהלים את הקשר ומחליטים על הצעד הבא',f:'להגדיר אילו פרטים באמת צריך לדעת על כל {s}, ומאיפה הם מגיעים היום.'},
+    docs:{w:'עובד הטיוטות',need:'מחירון, תבניות והצעות קודמות',t:'טיוטות מוכנות לבדיקה',d:'הצעות מחיר ומסמכים שחוזרים על עצמם נבנים מתוך מידע שכבר קיים, ומגיעים אליכם כטיוטה.',sys:'מכין טיוטה מתוך פרטים ומסמכים קודמים',hum:'בודקים, מתקנים ומאשרים לפני שליחה',f:'לאסוף 3–5 הצעות או מסמכים אחרונים ולזהות מה חוזר בהם.'},
+    sync:{w:'עובד העדכונים',need:'המערכות שבהן מקלידים את המידע היום',t:'מזינים פעם אחת',d:'פרט שמוזן במקום אחד מתעדכן בכל מקום שבו הוא נדרש, בלי להקליד אותו שוב.',sys:'מעביר ומעדכן את המידע בין המערכות',hum:'מזינים פעם אחת ובודקים חריגים',f:'לרשום אילו פרטים מוקלדים היום יותר מפעם אחת, ובאילו מקומות.'},
+    dash:{w:'עובד הסיכומים',need:'מקורות הנתונים שאתם כבר עובדים איתם',t:'תמונת מצב שמתעדכנת לבד',d:'המספרים החשובים מרוכזים במסך אחד ומתעדכנים בלי להכין דוח ידני.',sys:'מרכז את הנתונים ומעדכן אותם',hum:'קוראים את התמונה ומקבלים החלטות',f:'לבחור 3–5 שאלות שהייתם רוצים לקבל עליהן תשובה כל שבוע.'},
+    know:{w:'עובד הידע',need:'נהלים, מסמכים ותשובות שכבר קיימים',t:'הידע לא תלוי באדם אחד',d:'נהלים, תשובות ומידע חשוב נגישים לכל הצוות, גם כשמי שיודע לא זמין.',sys:'מאתר תשובות ונהלים מתוך המידע הקיים',hum:'מאשרים את התשובות ומעדכנים את הידע',f:'לרשום את 10 השאלות שהכי הרבה פעמים מופנות לאותו אדם.'},
+    map:{w:'',need:'',t:'מיפוי ותעדוף',d:'לפני שבוחרים כלי, מבינים מה קורה היום ומחליטים מה כדאי לקדם קודם — כולל איפה AI באמת יכול לעזור.',sys:'בשלב הזה עוד לא. קודם מחליטים מה הוא צריך לעשות',hum:'ממפים יחד תהליכים, מידע ומערכות, ומתעדפים',f:'פגישת מיפוי קצרה: אילו תהליכים, מי מעורב ואיפה נמצא המידע.'}
   };
   var ORDER=['inbox','crm','sync','docs','dash','know','map'];
   var W={
@@ -1186,11 +1267,11 @@ var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(
       '<p class="r-snap">'+esc(snap)+'</p><h4>כיוונים שמתאימים לכם</h4><ol class="r-dirs">';
     pick.forEach(function(k){var d=DIRS[k];
       h+='<li class="r-dir"><b>'+esc(fill(d.t))+'</b><p>'+esc(fill(d.d))+'</p><dl class="r-roles"><div><dt>העובד</dt><dd>'+esc(d.sys)+'</dd></div><div><dt>אתם</dt><dd>'+esc(d.hum)+'</dd></div></dl></li>'});
-    h+='</ol><h4>העובד הראשון שהייתי מתחיל איתו</h4><div class="r-first"><small>'+esc(fill(DIRS[pick[0]].t))+'</small><p>'+esc(fill(DIRS[pick[0]].f))+'</p></div>'+
+    var d0=DIRS[pick[0]];h+='</ol><h4>העובד הראשון שהייתי מתחיל איתו</h4><div class="r-first">'+(d0.w?'<small>'+esc(d0.w)+'</small><p><b>מה הוא עושה:</b> '+esc(d0.sys)+'.</p><p><b>מה צריך לחבר:</b> '+esc(d0.need)+(src.length?' (אצלכם היום: '+esc(src.join(', '))+')':'')+'.</p><p><b>צעד ראשון:</b> '+esc(fill(d0.f))+'</p>':'<small>קודם מיפוי</small><p>'+esc(fill(d0.f))+'</p>')+'</div>'+
       '<h4>איך זה יכול להיראות</h4><p class="r-track">'+(ongoing?
         '<strong>צוות שגדל</strong> — יש כאן כמה כיוונים. מתחילים בעובד אחד, ומוסיפים עוד לפי סדר עדיפויות.':
         '<strong>העובד הראשון</strong> — יש כיוון בולט אחד שאפשר להתחיל ממנו.')+
-      ' <a href="#contact">לקבוע שיחת אבחון של 20 דקות</a></p>';
+      ' <a href="https://wa.me/972507543510?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%90%D7%A8%D7%96%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%2020%20%D7%93%D7%A7%D7%95%D7%AA." target="_blank" rel="noopener noreferrer">לשיחת היכרות של 20 דקות</a></p>';
 
     var free=document.getElementById('qfree').value.trim();
     var msg='שלום ארז, עשיתי את הבדיקה המהירה באתר.\n'+
